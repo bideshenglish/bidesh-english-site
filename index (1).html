@@ -23,6 +23,10 @@
 <link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96">
 <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bidesh English">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -595,6 +599,12 @@ const lessonLinks = {
   "Airport Check-in, Security & Transit": "lesson.html?id=airport-transit",
   "Immigration Officer Questions": "lesson.html?id=immigration-officer",
   "Arriving: Pickup, Check-in & First Day": "lesson.html?id=arriving-first-day",
+  "Student Visa Interview": "lesson.html?id=student-visa-interview",
+  "University Admission Interview": "lesson.html?id=admission-interview",
+  "Explaining Your Study Plan & Funding": "lesson.html?id=study-plan-funding",
+  "Emailing & Calling the University": "lesson.html?id=email-call-university",
+  "Understanding Offer Letter, Fees & Deadlines": "lesson.html?id=offer-letter-fees",
+  "Arriving at University: Pickup & First Day": "lesson.html?id=arriving-university",
   "Greetings & Small Talk": "lesson.html?id=greetings-small-talk",
   "Phone Calls in English": "lesson.html?id=phone-calls",
   "Getting Around: Taxi, Bus & Train": "lesson.html?id=getting-around",
@@ -613,12 +623,26 @@ const lessonLinks = {
   "Understanding Your Rights at Work": "lesson.html?id=know-your-rights",
   "Reporting a Serious Problem: HR, Embassy & Helpline": "lesson.html?id=report-problem",
   "Asking for a Raise or a Better Job": "lesson.html?id=raise-better-job",
+  "Classroom English Basics": "lesson.html?id=classroom-basics",
+  "Making Friends & Campus Life": "lesson.html?id=making-friends-campus",
+  "Group Work, Presentations & Assignments": "lesson.html?id=group-work-presentations",
+  "Talking to Professors & Advisors": "lesson.html?id=professors-advisors",
+  "Library, Labs & Campus Services": "lesson.html?id=library-labs-services",
+  "Exams, Deadlines & Asking for Extensions": "lesson.html?id=exams-deadlines-extensions",
+  "Part-Time Jobs for Students": "lesson.html?id=student-part-time-jobs",
   "Renewing Visa, Work Permit & ID": "lesson.html?id=visa-renewal-id",
   "Renting a Room & Dealing with Landlords": "lesson.html?id=renting-room",
   "Doctor, Pharmacy & Hospital Visits": "lesson.html?id=doctor-pharmacy",
   "Emergency Calls: Police, Fire & Ambulance": "lesson.html?id=emergency-calls",
   "Police & ID Checks: What to Say": "lesson.html?id=police-id-checks",
   "Opening a Bank Account & Using ATM": "lesson.html?id=bank-atm",
+  "Sending Money Home": "lesson.html?id=send-money-home",
+  "Bills, Fines & Official Letters": "lesson.html?id=bills-fines-letters",
+  "Post Office, Courier & Parcels": "lesson.html?id=post-courier-parcels",
+  "Reading Public Signs & Notices": "lesson.html?id=public-signs",
+  "Making Appointments & Leaving Messages": "lesson.html?id=appointments-messages",
+  "Talking to Neighbors & Building Community": "lesson.html?id=neighbors-community",
+  "Avoiding Scams & Fake Offers": "lesson.html?id=avoid-scams",
   "Understanding Instructions on Site": "lesson.html?id=site-instructions",
   "Asking for Tools & Materials": "lesson.html?id=tools-materials",
   "Safety Signs & Warnings": "lesson.html?id=safety-signs",
@@ -630,7 +654,39 @@ const lessonLinks = {
   "Common Tools & Equipment": "lesson.html?id=con-tools",
   "Cement, Sand, Bricks & Rods": "lesson.html?id=con-materials",
   "Scaffolding & Working at Height": "lesson.html?id=con-height",
-  "Dig, Lift, Pour & Measure": "lesson.html?id=con-tasks"
+  "Dig, Lift, Pour & Measure": "lesson.html?id=con-tasks",
+  "Hand Signals, Machines & Site Vehicles": "lesson.html?id=con-signals-machines",
+  "Toolbox Talk, PPE & Site Rules": "lesson.html?id=con-toolbox",
+  "Heat, Water & Weather": "lesson.html?id=con-heat",
+  "Formwork, Concrete & Steel Helper": "lesson.html?id=con-concrete",
+  "Plastering, Painting & Finishing Helper": "lesson.html?id=con-finishing",
+  "Mistakes, Rework & Site Cleanup": "lesson.html?id=con-cleanup",
+  "Vehicle Check & Start of Day": "lesson.html?id=drv-check",
+  "Trip Orders & Addresses": "lesson.html?id=drv-orders",
+  "Directions & GPS": "lesson.html?id=drv-directions",
+  "Talking to Passengers": "lesson.html?id=drv-passengers",
+  "Fare, Change & Payment": "lesson.html?id=drv-fare",
+  "Traffic Signs & Rules": "lesson.html?id=drv-signs",
+  "Police Stops & Papers": "lesson.html?id=drv-police",
+  "Accidents & Breakdowns": "lesson.html?id=drv-accident",
+  "Fines, Parking & Tolls": "lesson.html?id=drv-fines",
+  "Late, Complaints & End of Day": "lesson.html?id=drv-complaints",
+  "Cleaning Tools & Supplies": "lesson.html?id=cln-tools",
+  "Chemical Labels & Never Mix": "lesson.html?id=cln-chemicals",
+  "Wet Floors & Safe Cleaning": "lesson.html?id=cln-wetfloor",
+  "Cleaning Rooms & Bathrooms": "lesson.html?id=cln-rooms",
+  "Hotel Rooms & Guests": "lesson.html?id=cln-guests",
+  "Trash, Laundry & Supplies": "lesson.html?id=cln-trash",
+  "Reporting Problems & Lost Items": "lesson.html?id=cln-report",
+  "Shifts, Supervisor & Checklist": "lesson.html?id=cln-shift",
+  "Daily Tasks & Instructions": "lesson.html?id=hsm-tasks",
+  "Kitchen & Food Safety": "lesson.html?id=hsm-kitchen",
+  "Laundry & Ironing": "lesson.html?id=hsm-laundry",
+  "Cleaning Safely at Home": "lesson.html?id=hsm-cleansafe",
+  "Looking After Children": "lesson.html?id=hsm-children",
+  "Elder Care at Home": "lesson.html?id=hsm-elder",
+  "Talking to Madam & Sir": "lesson.html?id=hsm-family",
+  "Problems, Rest & Asking for Help": "lesson.html?id=hsm-help"
 };
 
 (function(){
@@ -750,7 +806,10 @@ const professions = [
 ];
 // যে পেশার লেসন তৈরি হয়ে গেছে, তার নাম এখানে যোগ করুন (যেমন: professionLessons["ড্রাইভার"] = ["লেসন ১", ...])
 const professionLessons = {};
-professionLessons["সাধারণ শ্রমিক / নির্মাণকর্মী"] = ["Common Tools & Equipment","Cement, Sand, Bricks & Rods","Scaffolding & Working at Height","Dig, Lift, Pour & Measure"];
+professionLessons["সাধারণ শ্রমিক / নির্মাণকর্মী"] = ["Common Tools & Equipment","Cement, Sand, Bricks & Rods","Scaffolding & Working at Height","Dig, Lift, Pour & Measure","Hand Signals, Machines & Site Vehicles","Toolbox Talk, PPE & Site Rules","Heat, Water & Weather","Formwork, Concrete & Steel Helper","Plastering, Painting & Finishing Helper","Mistakes, Rework & Site Cleanup"];
+professionLessons["ড্রাইভার"] = ["Vehicle Check & Start of Day","Trip Orders & Addresses","Directions & GPS","Talking to Passengers","Fare, Change & Payment","Traffic Signs & Rules","Police Stops & Papers","Accidents & Breakdowns","Fines, Parking & Tolls","Late, Complaints & End of Day"];
+professionLessons["ক্লিনার / হাউসকিপিং"] = ["Cleaning Tools & Supplies","Chemical Labels & Never Mix","Wet Floors & Safe Cleaning","Cleaning Rooms & Bathrooms","Hotel Rooms & Guests","Trash, Laundry & Supplies","Reporting Problems & Lost Items","Shifts, Supervisor & Checklist"];
+professionLessons["গৃহকর্মী"] = ["Daily Tasks & Instructions","Kitchen & Food Safety","Laundry & Ironing","Cleaning Safely at Home","Looking After Children","Elder Care at Home","Talking to Madam & Sir","Problems, Rest & Asking for Help"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -865,6 +924,12 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Airport Check-in, Security & Transit":"বিমানবন্দর এয়ারপোর্ট চেক-ইন সিকিউরিটি ট্রানজিট ব্যাগ ওজন বোর্ডিং পাস গেট ফ্লাইট দেরি airport check-in security transit boarding gate baggage flight delayed",
     "Immigration Officer Questions":"ইমিগ্রেশন অফিসার প্রশ্ন পাসপোর্ট কন্ট্রোল কাস্টমস উদ্দেশ্য immigration officer passport control customs questions purpose declare cash",
     "Arriving: Pickup, Check-in & First Day":"পৌঁছানো এয়ারপোর্ট পিকআপ ড্রাইভার ক্যাম্প প্রথম দিন সিম কার্ড পাসপোর্ট arriving pickup driver camp first day sim card passport residence permit",
+    "Student Visa Interview":"স্টুডেন্ট ভিসা ইন্টারভিউ দূতাবাস পড়াশোনা অফিসার খরচ স্পনসর student visa interview embassy officer sponsor study abroad f1",
+    "University Admission Interview":"ভর্তি ইন্টারভিউ বিশ্ববিদ্যালয় নিজের সম্পর্কে প্রশ্ন admission interview university tell me about yourself why this course online interview",
+    "Explaining Your Study Plan & Funding":"পড়ার পরিকল্পনা খরচ স্পনসর বৃত্তি ব্যাংক স্টেটমেন্ট টিউশন study plan funding sponsor scholarship bank statement tuition proof of funds",
+    "Emailing & Calling the University":"ইমেইল ফোন বিশ্ববিদ্যালয় অ্যাডমিশন অফিস আবেদন email call phone university admissions office application status missing documents",
+    "Understanding Offer Letter, Fees & Deadlines":"অফার লেটার ফি ডেডলাইন ডিপোজিট শর্ত offer letter conditional unconditional deposit refundable deadline tuition fee cas",
+    "Arriving at University: Pickup & First Day":"বিশ্ববিদ্যালয়ে পৌঁছানো পিকআপ প্রথম দিন রেজিস্ট্রেশন আইডি কার্ড আবাসন arriving university pickup first day registration student id accommodation orientation",
     "Greetings & Small Talk":"সালাম হ্যালো কেমন আছেন ছোট কথা আলাপ পরিচয় প্রতিবেশী greetings small talk hello how are you nice to meet you slowly sorry pardon",
     "Phone Calls in English":"ফোন কল ফোনে কথা কল মোবাইল ওটিপি ঠকবাজ স্ক্যাম ব্যাংক phone call otp scam spell message hold on call back",
     "Getting Around: Taxi, Bus & Train":"ট্যাক্সি বাস ট্রেন মেট্রো ভাড়া মিটার স্টপ টিকিট কার্ড ঠকানো taxi bus train metro meter fare ticket card stop get off",
@@ -887,12 +952,26 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Understanding Your Rights at Work":"অধিকার চুক্তি কপি পাসপোর্ট ফেরত বেতন দেরি সই notice resign terminate rights contract passport salary",
     "Reporting a Serious Problem: HR, Embassy & Helpline":"গুরুতর সমস্যা অভিযোগ পুলিশ দূতাবাস হেল্পলাইন এইচআর বেতন না দেওয়া জরুরি emergency police embassy helpline report complaint",
     "Asking for a Raise or a Better Job":"বেতন বাড়ানো বেতন বৃদ্ধি ভালো কাজ প্রমোশন সুপারভাইজার raise promotion bonus better job salary increase training",
+    "Classroom English Basics":"ক্লাস ক্লাসরুম শিক্ষক প্রফেসর আবার বলুন আস্তে বলুন পড়াশোনা classroom class teacher professor repeat slowly student study abroad",
+    "Making Friends & Campus Life":"বন্ধু বন্ধুত্ব ক্যাম্পাস ক্লাব সহপাঠী পরিচয় কথা শুরু friends campus club classmate small talk introduce hang out student",
+    "Group Work, Presentations & Assignments":"গ্রুপ কাজ প্রেজেন্টেশন অ্যাসাইনমেন্ট প্লেজিয়ারিজম উপস্থাপনা group work presentation assignment plagiarism deadline project student",
+    "Talking to Professors & Advisors":"প্রফেসর অফিস আওয়ার অ্যাডভাইজার ইমেইল শিক্ষক গ্রেড professor office hours advisor email teacher grade meeting appointment student",
+    "Library, Labs & Campus Services":"লাইব্রেরি ল্যাব বই ধার জরিমানা প্রিন্ট স্টাডি রুম আইডি কার্ড library lab borrow renew fine print study room student id campus",
+    "Exams, Deadlines & Asking for Extensions":"পরীক্ষা ডেডলাইন সময় চাওয়া এক্সটেনশন পরীক্ষার হল exam deadline extension invigilator pens down late assignment student",
+    "Part-Time Jobs for Students":"পার্ট টাইম কাজ ছাত্র ভিসা কাজের ঘণ্টা চুক্তি বেতন part time job student visa work hours contract pay campus",
     "Renewing Visa, Work Permit & ID":"ভিসা নবায়ন ওয়ার্ক পারমিট আইডি এমিরেটস আইডি মেয়াদ শেষ রিনিউ পিআরও visa renew expire work permit emirates id iqama",
     "Renting a Room & Dealing with Landlords":"ঘর ভাড়া বাড়িওয়ালা জামানত রসিদ ভাড়া বিল মেস বেডস্পেস rent room landlord deposit agreement bills bedspace",
     "Doctor, Pharmacy & Hospital Visits":"ডাক্তার ফার্মেসি হাসপাতাল জ্বর ওষুধ অ্যালার্জি ইনস্যুরেন্স doctor pharmacy hospital fever medicine insurance symptoms",
     "Emergency Calls: Police, Fire & Ambulance":"জরুরি ফোন পুলিশ ফায়ার অ্যাম্বুলেন্স আগুন দুর্ঘটনা emergency call police fire ambulance accident help",
     "Police & ID Checks: What to Say":"পুলিশ আইডি চেক রাস্তায় থামানো দোভাষী অফিসার police id check stopped officer interpreter checkpoint",
     "Opening a Bank Account & Using ATM":"ব্যাংক অ্যাকাউন্ট খোলা এটিএম কার্ড পিন টাকা তোলা জমা স্যালারি অ্যাকাউন্ট bank account atm card pin withdraw deposit balance salary account",
+    "Sending Money Home":"দেশে টাকা পাঠানো রেমিট্যান্স এক্সচেঞ্জ রেট ফি রসিদ হুন্ডি বিকাশ send money home remittance exchange rate fee receipt hundi",
+    "Bills, Fines & Official Letters":"বিল জরিমানা সরকারি চিঠি নোটিস ভুয়া মেসেজ লিংক bill fine official letter notice overdue due date scam sms",
+    "Post Office, Courier & Parcels":"ডাকঘর কুরিয়ার পার্সেল ট্র্যাকিং ডেলিভারি পাঠানো post office courier parcel tracking delivery shipping dhl",
+    "Reading Public Signs & Notices":"সাইন নোটিস লেখা পড়া নিষেধ ছবি তোলা মেট্রো signs notices out of order staff only no photography no eating reserved",
+    "Making Appointments & Leaving Messages":"অ্যাপয়েন্টমেন্ট সময় নেওয়া মেসেজ রেখে যাওয়া ফোন appointment book time leave message reschedule cancel running late",
+    "Talking to Neighbors & Building Community":"প্রতিবেশী কমিউনিটি বন্ধু ঈদ শব্দ গান আড্ডা neighbor community friends eid noise invite group",
+    "Avoiding Scams & Fake Offers":"প্রতারণা ভুয়া অফার চাকরির ফি লটারি পুরস্কার ভয় দেখানো scam fake offer fake job visa fee lottery prize fraud",
     "Understanding Instructions on Site":"নির্দেশ বোঝা সাইট কাজের নির্দেশ instruction",
     "Asking for Tools & Materials":"যন্ত্র যন্ত্রপাতি সরঞ্জাম মালামাল চাওয়া tools materials",
     "Safety Signs & Warnings":"নিরাপত্তা সাইন সতর্কতা বিপদ সেফটি safety sign warning",
@@ -904,7 +983,39 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Common Tools & Equipment":"হাতুড়ি বেলচা ড্রিল মই যন্ত্র tools hammer drill shovel ladder",
     "Cement, Sand, Bricks & Rods":"সিমেন্ট বালি ইট রড মালামাল cement sand brick rod",
     "Scaffolding & Working at Height":"ভারা উঁচুতে হার্নেস মই উচ্চতা scaffolding height harness",
-    "Dig, Lift, Pour & Measure":"খোঁড়া তোলা ঢালা মাপা কংক্রিট dig lift pour measure concrete"
+    "Dig, Lift, Pour & Measure":"খোঁড়া তোলা ঢালা মাপা কংক্রিট dig lift pour measure concrete",
+    "Hand Signals, Machines & Site Vehicles":"হাতের ইশারা মেশিন ক্রেন এক্সকাভেটর ট্রাক সাইট গাড়ি hand signals crane excavator truck site vehicles",
+    "Toolbox Talk, PPE & Site Rules":"সেফটি মিটিং হেলমেট সুরক্ষা সরঞ্জাম সাইনবোর্ড নিয়ম toolbox talk ppe helmet danger sign site rules",
+    "Heat, Water & Weather":"গরম পানি আবহাওয়া রোদ ঝড় বৃষ্টি heat water weather shade storm rain",
+    "Formwork, Concrete & Steel Helper":"ছাঁচ কংক্রিট রড ঢালাই ফর্মওয়ার্ক রিবার formwork concrete rebar steel helper",
+    "Plastering, Painting & Finishing Helper":"প্লাস্টার রং পেইন্ট ফিনিশিং দেয়াল plaster paint finishing wall",
+    "Mistakes, Rework & Site Cleanup":"ভুল আবার কাজ সাইট পরিষ্কার আবর্জনা mistake rework cleanup waste site",
+    "Vehicle Check & Start of Day":"গাড়ি চেক দিন শুরু টায়ার ব্রেক তেল vehicle check tyre brake fuel driver",
+    "Trip Orders & Addresses":"ট্রিপ অর্ডার ঠিকানা পিকআপ trip order address pickup drop driver",
+    "Directions & GPS":"দিক বাঁ ডান সোজা জিপিএস directions left right straight gps driver",
+    "Talking to Passengers":"যাত্রী সিটবেল্ট এসি passenger seat belt welcome driver",
+    "Fare, Change & Payment":"ভাড়া খুচরা রসিদ কার্ড fare change receipt payment driver",
+    "Traffic Signs & Rules":"ট্রাফিক সাইন নিয়ম পার্কিং গতিসীমা traffic signs rules speed limit driver",
+    "Police Stops & Papers":"পুলিশ লাইসেন্স কাগজ police licence papers pull over driver",
+    "Accidents & Breakdowns":"দুর্ঘটনা আহত অ্যাম্বুলেন্স accident hurt ambulance breakdown driver",
+    "Fines, Parking & Tolls":"জরিমানা পার্কিং টোল fine parking toll ticket driver",
+    "Late, Complaints & End of Day":"দেরি অভিযোগ রিপোর্ট late complaint report delay driver",
+    "Cleaning Tools & Supplies":"ঝাড়ু মপ বালতি গ্লাভস সামগ্রী cleaning tools mop broom bucket gloves cleaner",
+    "Chemical Labels & Never Mix":"কেমিক্যাল লেবেল মেশাবেন না ব্লিচ chemical label never mix safety cleaner",
+    "Wet Floors & Safe Cleaning":"ভেজা মেঝে পিছলে সাইন wet floor slip sign cleaner",
+    "Cleaning Rooms & Bathrooms":"ঘর বাথরুম টয়লেট ঝাড়ু মোছা clean room bathroom toilet sweep mop cleaner",
+    "Hotel Rooms & Guests":"হোটেল অতিথি হাউসকিপিং নক hotel guest housekeeping knock cleaner",
+    "Trash, Laundry & Supplies":"ময়লা লন্ড্রি সাবান তোয়ালে trash laundry soap towels cleaner",
+    "Reporting Problems & Lost Items":"সমস্যা হারানো জিনিস লিক report lost found leak broken cleaner",
+    "Shifts, Supervisor & Checklist":"শিফট ছুটি সুপারভাইজার চেকলিস্ট shift day off supervisor checklist cleaner",
+    "Daily Tasks & Instructions":"কাজ নির্দেশ দেখিয়ে দিন tasks instructions show me housemaid maid",
+    "Kitchen & Food Safety":"রান্নাঘর চুলা ছুরি খাবার kitchen cook stove knife food housemaid",
+    "Laundry & Ironing":"কাপড় ধোয়া ইস্ত্রি laundry iron wash housemaid",
+    "Cleaning Safely at Home":"ঘর পরিষ্কার ব্লিচ গ্লাভস নিরাপদ cleaning safely bleach gloves housemaid",
+    "Looking After Children":"শিশু বাচ্চা স্নান জ্বর children baby bath fever housemaid",
+    "Elder Care at Home":"বয়স্ক ব্যথা ওষুধ elder care pain medicine housemaid",
+    "Talking to Madam & Sir":"ম্যাডাম স্যার নিয়ম কাজের সময় madam sir rules housemaid",
+    "Problems, Rest & Asking for Help":"সমস্যা বিশ্রাম বেতন ছুটি সাহায্য rest salary day off help housemaid"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
@@ -984,5 +1095,6 @@ if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').m
 }
 </script>
 <script src="wa-float.js" defer></script>
+<script src="pwa.js" defer></script>
 </body>
 </html>
