@@ -670,7 +670,15 @@ const lessonLinks = {
   "Police Stops & Papers": "lesson.html?id=drv-police",
   "Accidents & Breakdowns": "lesson.html?id=drv-accident",
   "Fines, Parking & Tolls": "lesson.html?id=drv-fines",
-  "Late, Complaints & End of Day": "lesson.html?id=drv-complaints"
+  "Late, Complaints & End of Day": "lesson.html?id=drv-complaints",
+  "Cleaning Tools & Supplies": "lesson.html?id=cln-tools",
+  "Chemical Labels & Never Mix": "lesson.html?id=cln-chemicals",
+  "Wet Floors & Safe Cleaning": "lesson.html?id=cln-wetfloor",
+  "Cleaning Rooms & Bathrooms": "lesson.html?id=cln-rooms",
+  "Hotel Rooms & Guests": "lesson.html?id=cln-guests",
+  "Trash, Laundry & Supplies": "lesson.html?id=cln-trash",
+  "Reporting Problems & Lost Items": "lesson.html?id=cln-report",
+  "Shifts, Supervisor & Checklist": "lesson.html?id=cln-shift"
 };
 
 (function(){
@@ -789,6 +797,7 @@ const professions = [
   ['<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>', "ইঞ্জিনিয়ার / টেকনিশিয়ান", "engineer technician"]
 ];
 // যে পেশার লেসন তৈরি হয়ে গেছে, তার নাম এখানে যোগ করুন (যেমন: professionLessons["ড্রাইভার"] = ["লেসন ১", ...])
+professionLessons["ক্লিনার / হাউসকিপিং"] = ["Cleaning Tools & Supplies","Chemical Labels & Never Mix","Wet Floors & Safe Cleaning","Cleaning Rooms & Bathrooms","Hotel Rooms & Guests","Trash, Laundry & Supplies","Reporting Problems & Lost Items","Shifts, Supervisor & Checklist"];
 const professionLessons = {};
 professionLessons["সাধারণ শ্রমিক / নির্মাণকর্মী"] = ["Common Tools & Equipment","Cement, Sand, Bricks & Rods","Scaffolding & Working at Height","Dig, Lift, Pour & Measure","Hand Signals, Machines & Site Vehicles","Toolbox Talk, PPE & Site Rules","Heat, Water & Weather","Formwork, Concrete & Steel Helper","Plastering, Painting & Finishing Helper","Mistakes, Rework & Site Cleanup"];
 professionLessons["ড্রাইভার"] = ["Vehicle Check & Start of Day","Trip Orders & Addresses","Directions & GPS","Talking to Passengers","Fare, Change & Payment","Traffic Signs & Rules","Police Stops & Papers","Accidents & Breakdowns","Fines, Parking & Tolls","Late, Complaints & End of Day"];
@@ -981,7 +990,15 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Police Stops & Papers":"পুলিশ লাইসেন্স কাগজ police licence papers pull over driver",
     "Accidents & Breakdowns":"দুর্ঘটনা আহত অ্যাম্বুলেন্স accident hurt ambulance breakdown driver",
     "Fines, Parking & Tolls":"জরিমানা পার্কিং টোল fine parking toll ticket driver",
-    "Late, Complaints & End of Day":"দেরি অভিযোগ রিপোর্ট late complaint report delay driver"
+    "Late, Complaints & End of Day":"দেরি অভিযোগ রিপোর্ট late complaint report delay driver",
+    "Cleaning Tools & Supplies":"ঝাড়ু মপ বালতি গ্লাভস সামগ্রী cleaning tools mop broom bucket gloves cleaner",
+    "Chemical Labels & Never Mix":"কেমিক্যাল লেবেল মেশাবেন না ব্লিচ chemical label never mix safety cleaner",
+    "Wet Floors & Safe Cleaning":"ভেজা মেঝে পিছলে সাইন wet floor slip sign cleaner",
+    "Cleaning Rooms & Bathrooms":"ঘর বাথরুম টয়লেট ঝাড়ু মোছা clean room bathroom toilet sweep mop cleaner",
+    "Hotel Rooms & Guests":"হোটেল অতিথি হাউসকিপিং নক hotel guest housekeeping knock cleaner",
+    "Trash, Laundry & Supplies":"ময়লা লন্ড্রি সাবান তোয়ালে trash laundry soap towels cleaner",
+    "Reporting Problems & Lost Items":"সমস্যা হারানো জিনিস লিক report lost found leak broken cleaner",
+    "Shifts, Supervisor & Checklist":"শিফট ছুটি সুপারভাইজার চেকলিস্ট shift day off supervisor checklist cleaner"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
