@@ -678,7 +678,23 @@ const lessonLinks = {
   "Hotel Rooms & Guests": "lesson.html?id=cln-guests",
   "Trash, Laundry & Supplies": "lesson.html?id=cln-trash",
   "Reporting Problems & Lost Items": "lesson.html?id=cln-report",
-  "Shifts, Supervisor & Checklist": "lesson.html?id=cln-shift"
+  "Shifts, Supervisor & Checklist": "lesson.html?id=cln-shift",
+  "Daily Tasks & Instructions": "lesson.html?id=hsm-tasks",
+  "Kitchen & Food Safety": "lesson.html?id=hsm-kitchen",
+  "Laundry & Ironing": "lesson.html?id=hsm-laundry",
+  "Cleaning Safely at Home": "lesson.html?id=hsm-cleansafe",
+  "Looking After Children": "lesson.html?id=hsm-children",
+  "Elder Care at Home": "lesson.html?id=hsm-elder",
+  "Talking to Madam & Sir": "lesson.html?id=hsm-family",
+  "Problems, Rest & Asking for Help": "lesson.html?id=hsm-help",
+  "Farm Tools & Equipment": "lesson.html?id=frm-tools",
+  "Crops, Planting & Watering": "lesson.html?id=frm-crops",
+  "Harvest, Picking & Packing": "lesson.html?id=frm-harvest",
+  "Heat, Water & Sun Safety": "lesson.html?id=frm-heat",
+  "Pesticides & Protection": "lesson.html?id=frm-spray",
+  "Tractors & Machines Safely": "lesson.html?id=frm-machines",
+  "Animals & Livestock": "lesson.html?id=frm-animals",
+  "Supervisor, Hours & Pay": "lesson.html?id=frm-supervisor"
 };
 
 (function(){
@@ -801,6 +817,8 @@ const professionLessons = {};
 professionLessons["সাধারণ শ্রমিক / নির্মাণকর্মী"] = ["Common Tools & Equipment","Cement, Sand, Bricks & Rods","Scaffolding & Working at Height","Dig, Lift, Pour & Measure","Hand Signals, Machines & Site Vehicles","Toolbox Talk, PPE & Site Rules","Heat, Water & Weather","Formwork, Concrete & Steel Helper","Plastering, Painting & Finishing Helper","Mistakes, Rework & Site Cleanup"];
 professionLessons["ড্রাইভার"] = ["Vehicle Check & Start of Day","Trip Orders & Addresses","Directions & GPS","Talking to Passengers","Fare, Change & Payment","Traffic Signs & Rules","Police Stops & Papers","Accidents & Breakdowns","Fines, Parking & Tolls","Late, Complaints & End of Day"];
 professionLessons["ক্লিনার / হাউসকিপিং"] = ["Cleaning Tools & Supplies","Chemical Labels & Never Mix","Wet Floors & Safe Cleaning","Cleaning Rooms & Bathrooms","Hotel Rooms & Guests","Trash, Laundry & Supplies","Reporting Problems & Lost Items","Shifts, Supervisor & Checklist"];
+professionLessons["গৃহকর্মী"] = ["Daily Tasks & Instructions","Kitchen & Food Safety","Laundry & Ironing","Cleaning Safely at Home","Looking After Children","Elder Care at Home","Talking to Madam & Sir","Problems, Rest & Asking for Help"];
+professionLessons["কৃষিকর্মী"] = ["Farm Tools & Equipment","Crops, Planting & Watering","Harvest, Picking & Packing","Heat, Water & Sun Safety","Pesticides & Protection","Tractors & Machines Safely","Animals & Livestock","Supervisor, Hours & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -998,7 +1016,23 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Hotel Rooms & Guests":"হোটেল অতিথি হাউসকিপিং নক hotel guest housekeeping knock cleaner",
     "Trash, Laundry & Supplies":"ময়লা লন্ড্রি সাবান তোয়ালে trash laundry soap towels cleaner",
     "Reporting Problems & Lost Items":"সমস্যা হারানো জিনিস লিক report lost found leak broken cleaner",
-    "Shifts, Supervisor & Checklist":"শিফট ছুটি সুপারভাইজার চেকলিস্ট shift day off supervisor checklist cleaner"
+    "Shifts, Supervisor & Checklist":"শিফট ছুটি সুপারভাইজার চেকলিস্ট shift day off supervisor checklist cleaner",
+    "Daily Tasks & Instructions":"কাজ নির্দেশ দেখিয়ে দিন tasks instructions show me housemaid maid",
+    "Kitchen & Food Safety":"রান্নাঘর চুলা ছুরি খাবার kitchen cook stove knife food housemaid",
+    "Laundry & Ironing":"কাপড় ধোয়া ইস্ত্রি laundry iron wash housemaid",
+    "Cleaning Safely at Home":"ঘর পরিষ্কার ব্লিচ গ্লাভস নিরাপদ cleaning safely bleach gloves housemaid",
+    "Looking After Children":"শিশু বাচ্চা স্নান জ্বর children baby bath fever housemaid",
+    "Elder Care at Home":"বয়স্ক ব্যথা ওষুধ elder care pain medicine housemaid",
+    "Talking to Madam & Sir":"ম্যাডাম স্যার নিয়ম কাজের সময় madam sir rules housemaid",
+    "Problems, Rest & Asking for Help":"সমস্যা বিশ্রাম বেতন ছুটি সাহায্য rest salary day off help housemaid",
+    "Farm Tools & Equipment":"খামার যন্ত্র কোদাল হাতল tools spade farm worker farmer",
+    "Crops, Planting & Watering":"ফসল বীজ মাটি সেচ আগাছা crops seeds soil water weeds farmer",
+    "Harvest, Picking & Packing":"ফসল তোলা পাকা ক্রেট harvest ripe crate picking farmer",
+    "Heat, Water & Sun Safety":"গরম রোদ ছায়া পানি heat shade water dizzy farmer",
+    "Pesticides & Protection":"কীটনাশক স্প্রে লেবেল গ্লাভস pesticide spray label gloves farmer",
+    "Tractors & Machines Safely":"ট্রাক্টর যন্ত্র গার্ড সিটবেল্ট tractor machine guard seat belt farmer",
+    "Animals & Livestock":"গরু পশু গোয়ালঘর animals cow barn feed farmer",
+    "Supervisor, Hours & Pay":"সুপারভাইজার কাজের সময় বেতন supervisor hours pay payday farmer"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
