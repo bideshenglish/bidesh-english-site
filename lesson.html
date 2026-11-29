@@ -619,9 +619,9 @@
             if (done || b.getAttribute('aria-disabled') === 'true') return;
             tries++;
             var o = opts[+b.dataset.k];
-            if (o === it){
+            if (o === it || o.note === it.note){
               done = true;
-              document.querySelectorAll('#opts .opt').forEach(function(x){ x.setAttribute('aria-disabled','true'); if (opts[+x.dataset.k] === it) x.classList.add('good'); });
+              document.querySelectorAll('#opts .opt').forEach(function(x){ x.setAttribute('aria-disabled','true'); if (opts[+x.dataset.k] === it || opts[+x.dataset.k].note === it.note) x.classList.add('good'); });
               $('#fb').innerHTML = fbHtml('ok', tries === 1 ? praise() : 'Got it!', t.tip, false) + nextBtn(lastQ ? (last ? 'পরের লেভেল →' : 'পরের কার্ড →') : 'পরের প্রশ্ন →', 'nx'); wireWhy();
               $('#nx').onclick = function(){ if (!lastQ){ q++; ask(); enter(); } else if (last) next(); else { i++; card(); enter(); } };
               $('#nx').focus();
