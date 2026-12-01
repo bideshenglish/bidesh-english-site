@@ -702,7 +702,14 @@ const lessonLinks = {
   "Noise, Eyes & Safety Gear": "lesson.html?id=fac-ppe",
   "Quality Checks & Defects": "lesson.html?id=fac-quality",
   "Line Leader, Teamwork & Handover": "lesson.html?id=fac-line",
-  "Shifts, Overtime & Pay": "lesson.html?id=fac-shift"
+  "Shifts, Overtime & Pay": "lesson.html?id=fac-shift",
+  "Sewing Machines, Needles & Thread": "lesson.html?id=gar-machines",
+  "Fabric, Parts & Operations": "lesson.html?id=gar-fabric",
+  "Needle, Machine & Posture Safety": "lesson.html?id=gar-safety",
+  "Fire Exits & Emergency": "lesson.html?id=gar-fire",
+  "Stitch Quality & Measurements": "lesson.html?id=gar-quality",
+  "Line, Targets & Teamwork": "lesson.html?id=gar-target",
+  "Overtime, Pay & Breaks": "lesson.html?id=gar-pay"
 };
 
 (function(){
@@ -828,6 +835,7 @@ professionLessons["ক্লিনার / হাউসকিপিং"] = ["Cle
 professionLessons["গৃহকর্মী"] = ["Daily Tasks & Instructions","Kitchen & Food Safety","Laundry & Ironing","Cleaning Safely at Home","Looking After Children","Elder Care at Home","Talking to Madam & Sir","Problems, Rest & Asking for Help"];
 professionLessons["কৃষিকর্মী"] = ["Farm Tools & Equipment","Crops, Planting & Watering","Harvest, Picking & Packing","Heat, Water & Sun Safety","Pesticides & Protection","Tractors & Machines Safely","Animals & Livestock","Supervisor, Hours & Pay"];
 professionLessons["মেশিন অপারেটর / ফ্যাক্টরি কর্মী"] = ["Factory Floor, Machines & Parts","Starting & Stopping Machines Safely","Machine Guards & Moving Parts","Lockout/Tagout & Repairs","Noise, Eyes & Safety Gear","Quality Checks & Defects","Line Leader, Teamwork & Handover","Shifts, Overtime & Pay"];
+professionLessons["গার্মেন্টস / সেলাই কর্মী"] = ["Sewing Machines, Needles & Thread", "Fabric, Parts & Operations", "Needle, Machine & Posture Safety", "Fire Exits & Emergency", "Stitch Quality & Measurements", "Line, Targets & Teamwork", "Overtime, Pay & Breaks"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1049,7 +1057,14 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Noise, Eyes & Safety Gear":"গোলমাল ইয়ারপ্লাগ চশমা noise earplugs safety glasses ppe operator",
     "Quality Checks & Defects":"মান ত্রুটি ফাটল গোনা quality defect crack count operator",
     "Line Leader, Teamwork & Handover":"লাইন লিডার টিম শিফট হস্তান্তর line leader team handover operator",
-    "Shifts, Overtime & Pay":"শিফট ওভারটাইম বেতন পে-স্লিপ shift overtime payday payslip operator"
+    "Shifts, Overtime & Pay":"শিফট ওভারটাইম বেতন পে-স্লিপ shift overtime payday payslip operator",
+    "Sewing Machines, Needles & Thread":"সেলাই মেশিন সুই সুতা needle thread sewing machine garments",
+    "Fabric, Parts & Operations":"কাপড় কলার হাতা fabric collar sleeve seam সেলাই অংশ",
+    "Needle, Machine & Posture Safety":"সুই মেশিন নিরাপত্তা বসার ভঙ্গি needle safety posture",
+    "Fire Exits & Emergency":"আগুন বের হওয়ার পথ জরুরি fire exit emergency garments",
+    "Stitch Quality & Measurements":"সেলাই মান মাপ skipped stitch seam measure reject",
+    "Line, Targets & Teamwork":"টার্গেট বান্ডিল লাইন টিম target bundle line team",
+    "Overtime, Pay & Breaks":"ওভারটাইম বেতন পে-স্লিপ বিরতি overtime payday payslip break"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
