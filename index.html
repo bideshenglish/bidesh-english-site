@@ -694,7 +694,15 @@ const lessonLinks = {
   "Pesticides & Protection": "lesson.html?id=frm-spray",
   "Tractors & Machines Safely": "lesson.html?id=frm-machines",
   "Animals & Livestock": "lesson.html?id=frm-animals",
-  "Supervisor, Hours & Pay": "lesson.html?id=frm-supervisor"
+  "Supervisor, Hours & Pay": "lesson.html?id=frm-supervisor",
+  "Factory Floor, Machines & Parts": "lesson.html?id=fac-floor",
+  "Starting & Stopping Machines Safely": "lesson.html?id=fac-start",
+  "Machine Guards & Moving Parts": "lesson.html?id=fac-guards",
+  "Lockout/Tagout & Repairs": "lesson.html?id=fac-lockout",
+  "Noise, Eyes & Safety Gear": "lesson.html?id=fac-ppe",
+  "Quality Checks & Defects": "lesson.html?id=fac-quality",
+  "Line Leader, Teamwork & Handover": "lesson.html?id=fac-line",
+  "Shifts, Overtime & Pay": "lesson.html?id=fac-shift"
 };
 
 (function(){
@@ -819,6 +827,7 @@ professionLessons["ড্রাইভার"] = ["Vehicle Check & Start of Day",
 professionLessons["ক্লিনার / হাউসকিপিং"] = ["Cleaning Tools & Supplies","Chemical Labels & Never Mix","Wet Floors & Safe Cleaning","Cleaning Rooms & Bathrooms","Hotel Rooms & Guests","Trash, Laundry & Supplies","Reporting Problems & Lost Items","Shifts, Supervisor & Checklist"];
 professionLessons["গৃহকর্মী"] = ["Daily Tasks & Instructions","Kitchen & Food Safety","Laundry & Ironing","Cleaning Safely at Home","Looking After Children","Elder Care at Home","Talking to Madam & Sir","Problems, Rest & Asking for Help"];
 professionLessons["কৃষিকর্মী"] = ["Farm Tools & Equipment","Crops, Planting & Watering","Harvest, Picking & Packing","Heat, Water & Sun Safety","Pesticides & Protection","Tractors & Machines Safely","Animals & Livestock","Supervisor, Hours & Pay"];
+professionLessons["মেশিন অপারেটর / ফ্যাক্টরি কর্মী"] = ["Factory Floor, Machines & Parts","Starting & Stopping Machines Safely","Machine Guards & Moving Parts","Lockout/Tagout & Repairs","Noise, Eyes & Safety Gear","Quality Checks & Defects","Line Leader, Teamwork & Handover","Shifts, Overtime & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1032,7 +1041,15 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Pesticides & Protection":"কীটনাশক স্প্রে লেবেল গ্লাভস pesticide spray label gloves farmer",
     "Tractors & Machines Safely":"ট্রাক্টর যন্ত্র গার্ড সিটবেল্ট tractor machine guard seat belt farmer",
     "Animals & Livestock":"গরু পশু গোয়ালঘর animals cow barn feed farmer",
-    "Supervisor, Hours & Pay":"সুপারভাইজার কাজের সময় বেতন supervisor hours pay payday farmer"
+    "Supervisor, Hours & Pay":"সুপারভাইজার কাজের সময় বেতন supervisor hours pay payday farmer",
+    "Factory Floor, Machines & Parts":"কারখানা মেশিন বোতাম বেল্ট যন্ত্রাংশ factory floor machine button belt parts operator",
+    "Starting & Stopping Machines Safely":"মেশিন চালু বন্ধ থামো বিপদ start stop emergency machine operator",
+    "Machine Guards & Moving Parts":"গার্ড চলন্ত অংশ ঢিলা কাপড় machine guard moving parts loose clothes operator",
+    "Lockout/Tagout & Repairs":"তালা ট্যাগ লকআউট মেরামত lockout tagout lock repair operator",
+    "Noise, Eyes & Safety Gear":"গোলমাল ইয়ারপ্লাগ চশমা noise earplugs safety glasses ppe operator",
+    "Quality Checks & Defects":"মান ত্রুটি ফাটল গোনা quality defect crack count operator",
+    "Line Leader, Teamwork & Handover":"লাইন লিডার টিম শিফট হস্তান্তর line leader team handover operator",
+    "Shifts, Overtime & Pay":"শিফট ওভারটাইম বেতন পে-স্লিপ shift overtime payday payslip operator"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
