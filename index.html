@@ -709,7 +709,14 @@ const lessonLinks = {
   "Fire Exits & Emergency": "lesson.html?id=gar-fire",
   "Stitch Quality & Measurements": "lesson.html?id=gar-quality",
   "Line, Targets & Teamwork": "lesson.html?id=gar-target",
-  "Overtime, Pay & Breaks": "lesson.html?id=gar-pay"
+  "Overtime, Pay & Breaks": "lesson.html?id=gar-pay",
+  "Gate, ID & Visitor Log": "lesson.html?id=sg-gate",
+  "Vehicles, Parcels & Deliveries": "lesson.html?id=sg-vehicles",
+  "Patrol & Suspicious Things": "lesson.html?id=sg-patrol",
+  "Radio, Phone & Clear Messages": "lesson.html?id=sg-radio",
+  "Difficult People & Saying No Politely": "lesson.html?id=sg-people",
+  "Emergencies: Fire, Injury & Calling Help": "lesson.html?id=sg-emergency",
+  "Reports, Handover & Pay": "lesson.html?id=sg-report"
 };
 
 (function(){
@@ -836,6 +843,7 @@ professionLessons["গৃহকর্মী"] = ["Daily Tasks & Instructions","K
 professionLessons["কৃষিকর্মী"] = ["Farm Tools & Equipment","Crops, Planting & Watering","Harvest, Picking & Packing","Heat, Water & Sun Safety","Pesticides & Protection","Tractors & Machines Safely","Animals & Livestock","Supervisor, Hours & Pay"];
 professionLessons["মেশিন অপারেটর / ফ্যাক্টরি কর্মী"] = ["Factory Floor, Machines & Parts","Starting & Stopping Machines Safely","Machine Guards & Moving Parts","Lockout/Tagout & Repairs","Noise, Eyes & Safety Gear","Quality Checks & Defects","Line Leader, Teamwork & Handover","Shifts, Overtime & Pay"];
 professionLessons["গার্মেন্টস / সেলাই কর্মী"] = ["Sewing Machines, Needles & Thread", "Fabric, Parts & Operations", "Needle, Machine & Posture Safety", "Fire Exits & Emergency", "Stitch Quality & Measurements", "Line, Targets & Teamwork", "Overtime, Pay & Breaks"];
+professionLessons["সেফটি গার্ড"] = ["Gate, ID & Visitor Log", "Vehicles, Parcels & Deliveries", "Patrol & Suspicious Things", "Radio, Phone & Clear Messages", "Difficult People & Saying No Politely", "Emergencies: Fire, Injury & Calling Help", "Reports, Handover & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1064,7 +1072,14 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Fire Exits & Emergency":"আগুন বের হওয়ার পথ জরুরি fire exit emergency garments",
     "Stitch Quality & Measurements":"সেলাই মান মাপ skipped stitch seam measure reject",
     "Line, Targets & Teamwork":"টার্গেট বান্ডিল লাইন টিম target bundle line team",
-    "Overtime, Pay & Breaks":"ওভারটাইম বেতন পে-স্লিপ বিরতি overtime payday payslip break"
+    "Overtime, Pay & Breaks":"ওভারটাইম বেতন পে-স্লিপ বিরতি overtime payday payslip break",
+    "Gate, ID & Visitor Log":"গেট আইডি দর্শনার্থী খাতা gate id visitor log security guard",
+    "Vehicles, Parcels & Deliveries":"গাড়ি পার্সেল ডেলিভারি পার্কিং vehicle parcel delivery park",
+    "Patrol & Suspicious Things":"টহল সন্দেহজনক ব্যাগ দরজা patrol suspicious bag door",
+    "Radio, Phone & Clear Messages":"রেডিও ফোন আবার বলুন বানান radio say again copy spell",
+    "Difficult People & Saying No Politely":"রাগী মানুষ না বলা শান্ত নিয়ম calm rule polite refuse",
+    "Emergencies: Fire, Injury & Calling Help":"আগুন আহত অ্যাম্বুলেন্স সিঁড়ি fire hurt ambulance stairs exit",
+    "Reports, Handover & Pay":"রিপোর্ট শিফট হস্তান্তর বেতন report shift handover payday"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
