@@ -716,7 +716,15 @@ const lessonLinks = {
   "Radio, Phone & Clear Messages": "lesson.html?id=sg-radio",
   "Difficult People & Saying No Politely": "lesson.html?id=sg-people",
   "Emergencies: Fire, Injury & Calling Help": "lesson.html?id=sg-emergency",
-  "Reports, Handover & Pay": "lesson.html?id=sg-report"
+  "Reports, Handover & Pay": "lesson.html?id=sg-report",
+  "Electrician Tools & Materials": "lesson.html?id=el-tools",
+  "Wires, Cables, Breakers & Parts": "lesson.html?id=el-parts",
+  "Power Off First: Test & Lock": "lesson.html?id=el-poweroff",
+  "Reading Plans & Instructions": "lesson.html?id=el-plans",
+  "Installing Sockets, Switches & Lights": "lesson.html?id=el-install",
+  "Testing & Finding Faults": "lesson.html?id=el-test",
+  "Ladders, Wet Places, Power Lines & Shock": "lesson.html?id=el-hazards",
+  "Team, Supervisor, Hours & Pay": "lesson.html?id=el-team"
 };
 
 (function(){
@@ -844,6 +852,7 @@ professionLessons["কৃষিকর্মী"] = ["Farm Tools & Equipment","Cr
 professionLessons["মেশিন অপারেটর / ফ্যাক্টরি কর্মী"] = ["Factory Floor, Machines & Parts","Starting & Stopping Machines Safely","Machine Guards & Moving Parts","Lockout/Tagout & Repairs","Noise, Eyes & Safety Gear","Quality Checks & Defects","Line Leader, Teamwork & Handover","Shifts, Overtime & Pay"];
 professionLessons["গার্মেন্টস / সেলাই কর্মী"] = ["Sewing Machines, Needles & Thread", "Fabric, Parts & Operations", "Needle, Machine & Posture Safety", "Fire Exits & Emergency", "Stitch Quality & Measurements", "Line, Targets & Teamwork", "Overtime, Pay & Breaks"];
 professionLessons["সেফটি গার্ড"] = ["Gate, ID & Visitor Log", "Vehicles, Parcels & Deliveries", "Patrol & Suspicious Things", "Radio, Phone & Clear Messages", "Difficult People & Saying No Politely", "Emergencies: Fire, Injury & Calling Help", "Reports, Handover & Pay"];
+professionLessons["ইলেকট্রিশিয়ান"] = ["Electrician Tools & Materials", "Wires, Cables, Breakers & Parts", "Power Off First: Test & Lock", "Reading Plans & Instructions", "Installing Sockets, Switches & Lights", "Testing & Finding Faults", "Ladders, Wet Places, Power Lines & Shock", "Team, Supervisor, Hours & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1079,7 +1088,15 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Radio, Phone & Clear Messages":"রেডিও ফোন আবার বলুন বানান radio say again copy spell",
     "Difficult People & Saying No Politely":"রাগী মানুষ না বলা শান্ত নিয়ম calm rule polite refuse",
     "Emergencies: Fire, Injury & Calling Help":"আগুন আহত অ্যাম্বুলেন্স সিঁড়ি fire hurt ambulance stairs exit",
-    "Reports, Handover & Pay":"রিপোর্ট শিফট হস্তান্তর বেতন report shift handover payday"
+    "Reports, Handover & Pay":"রিপোর্ট শিফট হস্তান্তর বেতন report shift handover payday",
+    "Electrician Tools & Materials":"ইলেকট্রিশিয়ান যন্ত্র প্লায়ার্স টেস্টার তার tools pliers tester wire electrician",
+    "Wires, Cables, Breakers & Parts":"ব্রেকার সুইচ সকেট ক্যাবল breaker switch socket cable conduit",
+    "Power Off First: Test & Lock":"পাওয়ার বন্ধ টেস্ট তালা ট্যাগ power off test lock tag lockout",
+    "Reading Plans & Instructions":"নকশা প্ল্যান বাম ডান উচ্চতা plan left right high floor",
+    "Installing Sockets, Switches & Lights":"বসানো জোড়া শক্ত ঢাকনা fix connect tight cover install",
+    "Testing & Finding Faults":"ত্রুটি ট্রিপ পোড়া গন্ধ fault trip burning smell breaker",
+    "Ladders, Wet Places, Power Lines & Shock":"মই ভেজা ওভারহেড লাইন শক ladder wet power line shock GFCI",
+    "Team, Supervisor, Hours & Pay":"যোগ্য সঙ্গী শিফট ওভারটাইম বেতন qualified partner shift overtime payday"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];

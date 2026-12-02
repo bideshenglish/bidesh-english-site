@@ -87,7 +87,7 @@ window.LESSON = {
   ],
   "traps": [
     {
-      "title": "Park, Pack, Pork",
+      "title": "Park, Pack, Back",
       "intro": "শুনতে কাছাকাছি।",
       "items": [
         {
@@ -101,9 +101,9 @@ window.LESSON = {
           "say": "Pack"
         },
         {
-          "en": "Pork",
-          "note": "শূকরের মাংস",
-          "say": "Pork"
+          "en": "Back",
+          "note": "পিছনে",
+          "say": "Back"
         }
       ],
       "tip": "\"Park here\" মানে এখানে গাড়ি রাখুন।"
