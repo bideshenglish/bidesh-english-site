@@ -731,7 +731,14 @@ const lessonLinks = {
   "Hot Water, Steam & Burns": "lesson.html?id=pl-hot",
   "Sewage, Gas Smells & Confined Spaces": "lesson.html?id=pl-sewer",
   "Wet Work, Lifting & Tool Safety": "lesson.html?id=pl-safety",
-  "Team, Hours & Pay": "lesson.html?id=pl-team"
+  "Team, Hours & Pay": "lesson.html?id=pl-team",
+  "Welding Tools, Machines & Metal": "lesson.html?id=wl-tools",
+  "Drawings, Measuring, Fit-up & Checking": "lesson.html?id=wl-plans",
+  "Eyes, Face & Protective Gear": "lesson.html?id=wl-eyes",
+  "Fumes, Air & Confined Spaces": "lesson.html?id=wl-fumes",
+  "Fire, Sparks & Fire Watch": "lesson.html?id=wl-fire",
+  "Electric Shock & Burns": "lesson.html?id=wl-shock",
+  "Welding Team, Hours & Pay": "lesson.html?id=wl-team"
 };
 
 (function(){
@@ -861,6 +868,7 @@ professionLessons["গার্মেন্টস / সেলাই কর্ম
 professionLessons["সেফটি গার্ড"] = ["Gate, ID & Visitor Log", "Vehicles, Parcels & Deliveries", "Patrol & Suspicious Things", "Radio, Phone & Clear Messages", "Difficult People & Saying No Politely", "Emergencies: Fire, Injury & Calling Help", "Reports, Handover & Pay"];
 professionLessons["ইলেকট্রিশিয়ান"] = ["Electrician Tools & Materials", "Wires, Cables, Breakers & Parts", "Power Off First: Test & Lock", "Reading Plans & Instructions", "Installing Sockets, Switches & Lights", "Testing & Finding Faults", "Ladders, Wet Places, Power Lines & Shock", "Team, Supervisor, Hours & Pay"];
 professionLessons["প্লাম্বার / পাইপ ফিটার"] = ["Pipes, Fittings & Plumbing Tools", "Plans, Measuring, Cutting & Joining", "Leaks, Taps, Drains & Customers", "Hot Water, Steam & Burns", "Sewage, Gas Smells & Confined Spaces", "Wet Work, Lifting & Tool Safety", "Team, Hours & Pay"];
+professionLessons["ওয়েল্ডার / ফ্যাব্রিকেটর"] = ["Welding Tools, Machines & Metal", "Drawings, Measuring, Fit-up & Checking", "Eyes, Face & Protective Gear", "Fumes, Air & Confined Spaces", "Fire, Sparks & Fire Watch", "Electric Shock & Burns", "Welding Team, Hours & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1111,7 +1119,14 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Hot Water, Steam & Burns":"গরম পানি বাষ্প পোড়া hot water steam burn heater gloves",
     "Sewage, Gas Smells & Confined Spaces":"নর্দমা গ্যাস গন্ধ বদ্ধ জায়গা sewage gas smell confined space dizzy",
     "Wet Work, Lifting & Tool Safety":"ভেজা ভারী তোলা GFCI ঝিনঝিন wet lifting heavy tingle tools",
-    "Team, Hours & Pay":"টিম শিফট ওভারটাইম বেতন প্রশিক্ষণ partner shift overtime payday trained"
+    "Team, Hours & Pay":"টিম শিফট ওভারটাইম বেতন প্রশিক্ষণ partner shift overtime payday trained",
+    "Welding Tools, Machines & Metal":"ওয়েল্ডার যন্ত্র গ্রাইন্ডার ইলেকট্রোড ধাতু welding grinder electrode steel plate clamp",
+    "Drawings, Measuring, Fit-up & Checking":"নকশা মাপা জোড়া ফাটল drawing measure weld crack length",
+    "Eyes, Face & Protective Gear":"চোখ হেলমেট গ্লাভস আলো helmet gloves eyes light safety shoes",
+    "Fumes, Air & Confined Spaces":"ধোঁয়া বাতাস বদ্ধ জায়গা মাথা ঘোরা smoke fumes air confined space dizzy",
+    "Fire, Sparks & Fire Watch":"আগুন স্ফুলিঙ্গ ফায়ার ওয়াচ fire sparks fire watch extinguisher",
+    "Electric Shock & Burns":"শক পোড়া ভেজা গরম ধাতু electric shock burn wet hot metal",
+    "Welding Team, Hours & Pay":"টিম শিফট ওভারটাইম বেতন প্রশিক্ষণ partner shift overtime payday trained"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
