@@ -1,8 +1,9 @@
 /* Bidesh English service worker.
    Policy: network-first (so new lessons always appear), cache only as offline fallback.
    Bump VERSION only if you change this file. */
-var VERSION = 'be-v1';
-var CORE = ['/', '/index.html', '/lesson.html', '/favicon-192.png', '/logo.png'];
+var VERSION = 'be-v2';
+var CORE = ['/', '/index.html', '/lesson.html', '/about.html', '/privacy.html', '/terms.html', '/favicon-192.png', '/logo.png'];
+var OFFLINE = '<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bidesh English</title></head><body style="font-family:sans-serif;text-align:center;padding:48px 20px;background:#E6F1EA;color:#12301f"><h2>ইন্টারনেট নেই</h2><p>নেট এলে আবার চেষ্টা করুন। আপনার অগ্রগতি ফোনে সংরক্ষিত আছে।</p><p><button onclick="location.reload()" style="font-size:18px;padding:12px 28px;border:0;border-radius:999px;background:#0F5A33;color:#fff">আবার চেষ্টা করুন</button></p></body></html>';
 
 self.addEventListener('install', function (e) {
   e.waitUntil(
@@ -39,8 +40,12 @@ self.addEventListener('fetch', function (e) {
       return caches.match(req, { ignoreSearch: false }).then(function (hit) {
         if (hit) return hit;
         if (req.mode === 'navigate') {
-          return caches.match(url.pathname.indexOf('lesson') > -1 ? '/lesson.html' : '/index.html').then(function (p) {
-            return p || caches.match('/');
+          /* Never answer another page with the home page. Try this exact page, then the same page without the query, then a short offline note. */
+          return caches.match(url.pathname, { ignoreSearch: true }).then(function (p) {
+            if (p) return p;
+            var isHome = url.pathname === '/' || url.pathname === '/index.html';
+            if (isHome) return caches.match('/index.html');
+            return new Response(OFFLINE, { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
           });
         }
         return Response.error();
