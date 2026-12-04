@@ -745,7 +745,17 @@ const lessonLinks = {
   "Plastering, Finishing & Cleaning": "lesson.html?id=ms-plaster",
   "Cutting Bricks & Silica Dust": "lesson.html?id=ms-cutting",
   "Ladders, Scaffolds, Height & Lifting": "lesson.html?id=ms-height",
-  "Mason Team, Helpers & Pay": "lesson.html?id=ms-team"
+  "Mason Team, Helpers & Pay": "lesson.html?id=ms-team",
+  "Wood, Boards & Hand Tools": "lesson.html?id=cp-wood",
+  "Plans, Measuring & Marking": "lesson.html?id=cp-plans",
+  "Saws & Kickback Safety": "lesson.html?id=cp-saws",
+  "Drills, Sanders, Nail Guns, Cords & Dust": "lesson.html?id=cp-power",
+  "Nails, Screws, Glue & Joints": "lesson.html?id=cp-join",
+  "Formwork for Concrete": "lesson.html?id=cp-forms",
+  "Framing, Studs, Shoring & Scaffolds": "lesson.html?id=cp-frame",
+  "Doors, Windows, Trim & Finishing": "lesson.html?id=cp-doors",
+  "Ladders, Heights, Openings & Tidy Sites": "lesson.html?id=cp-height",
+  "Carpenter Team, Foreman, Handover & Pay": "lesson.html?id=cp-team"
 };
 
 (function(){
@@ -877,6 +887,7 @@ professionLessons["ইলেকট্রিশিয়ান"] = ["Electrician 
 professionLessons["প্লাম্বার / পাইপ ফিটার"] = ["Pipes, Fittings & Plumbing Tools", "Plans, Measuring, Cutting & Joining", "Leaks, Taps, Drains & Customers", "Hot Water, Steam & Burns", "Sewage, Gas Smells & Confined Spaces", "Wet Work, Lifting & Tool Safety", "Team, Hours & Pay"];
 professionLessons["ওয়েল্ডার / ফ্যাব্রিকেটর"] = ["Welding Tools, Machines & Metal", "Drawings, Measuring, Fit-up & Checking", "Eyes, Face & Protective Gear", "Fumes, Air & Confined Spaces", "Fire, Sparks & Fire Watch", "Electric Shock & Burns", "Welding Team, Hours & Pay"];
 professionLessons["মেসন (রাজমিস্ত্রি)"] = ["Bricks, Blocks, Mortar & Mason Tools", "Mixing Mortar & Protecting Your Skin", "Laying, Level, Plumb & Measuring", "Plastering, Finishing & Cleaning", "Cutting Bricks & Silica Dust", "Ladders, Scaffolds, Height & Lifting", "Mason Team, Helpers & Pay"];
+professionLessons["কার্পেন্টার"] = ["Wood, Boards & Hand Tools", "Plans, Measuring & Marking", "Saws & Kickback Safety", "Drills, Sanders, Nail Guns, Cords & Dust", "Nails, Screws, Glue & Joints", "Formwork for Concrete", "Framing, Studs, Shoring & Scaffolds", "Doors, Windows, Trim & Finishing", "Ladders, Heights, Openings & Tidy Sites", "Carpenter Team, Foreman, Handover & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1141,7 +1152,17 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Plastering, Finishing & Cleaning":"প্লাস্টার মসৃণ ঝাঁট পরিষ্কার plaster smooth sweep clean finish",
     "Cutting Bricks & Silica Dust":"ইট কাটা ধুলো সিলিকা পানি মাস্ক cutting dust silica water mask blade",
     "Ladders, Scaffolds, Height & Lifting":"মই ভারা উচ্চতা ভারী তোলা ladder scaffold height lifting harness",
-    "Mason Team, Helpers & Pay":"হেল্পার টিম শিফট ওভারটাইম বেতন helper shift overtime payday trained"
+    "Mason Team, Helpers & Pay":"হেল্পার টিম শিফট ওভারটাইম বেতন helper shift overtime payday trained",
+    "Wood, Boards & Hand Tools":"কাঠ বোর্ড হ্যান্ড টুল হাতুড়ি করাত wood board hammer saw",
+    "Plans, Measuring & Marking":"নকশা মাপ দাগ plan measure mark tape square",
+    "Saws & Kickback Safety":"করাত কিকব্যাক saw kickback table saw guard",
+    "Drills, Sanders, Nail Guns, Cords & Dust":"ড্রিল স্যান্ডার কর্ড ধুলো drill sander cord dust",
+    "Nails, Screws, Glue & Joints":"পেরেক স্ক্রু আঠা জোড় nail screw glue joint",
+    "Formwork for Concrete":"ফর্মওয়ার্ক কংক্রিট শাটারিং formwork concrete",
+    "Framing, Studs, Shoring & Scaffolds":"ফ্রেম স্টাড ভারা ব্রেস frame stud scaffold brace",
+    "Doors, Windows, Trim & Finishing":"দরজা জানালা কব্জা হ্যান্ডেল door window hinge trim",
+    "Ladders, Heights, Openings & Tidy Sites":"মই উঁচু গর্ত গার্ডরেল ladder height hole guardrail",
+    "Carpenter Team, Foreman, Handover & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
