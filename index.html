@@ -773,7 +773,16 @@ const lessonLinks = {
   "Sanding, Old Paint & Dust": "lesson.html?id=pt-dust",
   "Ladders, Scaffolds & Working at Height": "lesson.html?id=pt-height",
   "Customers, Furniture, Mistakes & Handover": "lesson.html?id=pt-client",
-  "Painter Team, Foreman & Pay": "lesson.html?id=pt-team"
+  "Painter Team, Foreman & Pay": "lesson.html?id=pt-team",
+  "Tiles, Trowels, Spacers & Hand Tools": "lesson.html?id=tl-tools",
+  "Layout, Measuring, Patterns & Quantities": "lesson.html?id=tl-plans",
+  "Preparing Floors & Walls": "lesson.html?id=tl-prep",
+  "Mixing Adhesive & Laying Tiles": "lesson.html?id=tl-lay",
+  "Cutting Tiles & Dust": "lesson.html?id=tl-cut",
+  "Grout, Joints, Sealing & Cleaning": "lesson.html?id=tl-grout",
+  "Cement, Adhesive, Knees & Your Body": "lesson.html?id=tl-skin",
+  "Repairs, Odd Spaces & Customer Handover": "lesson.html?id=tl-fix",
+  "Tile Team, Foreman & Pay": "lesson.html?id=tl-team"
 };
 
 (function(){
@@ -908,6 +917,7 @@ professionLessons["মেসন (রাজমিস্ত্রি)"] = ["Bricks
 professionLessons["কার্পেন্টার"] = ["Wood, Boards & Hand Tools", "Plans, Measuring & Marking", "Saws & Kickback Safety", "Drills, Sanders, Nail Guns, Cords & Dust", "Nails, Screws, Glue & Joints", "Formwork for Concrete", "Framing, Studs, Shoring & Scaffolds", "Doors, Windows, Trim & Finishing", "Ladders, Heights, Openings & Tidy Sites", "Carpenter Team, Foreman, Handover & Pay"];
 professionLessons["স্টিল ফিক্সার"] = ["Rebar, Bar Sizes & Hand Tools", "Bar Schedules, Spacing, Cover & Quantities", "Cutting & Bending Bars", "Placing, Tying, Chairs & Mesh", "Sharp Ends, Caps & Walking on Rebar", "Unloading, Carrying, Cranes & Signals", "Back, Hands, Knees & Weather", "Checking Before the Pour", "Steel Fixer Team, Foreman & Pay"];
 professionLessons["পেইন্টার"] = ["Paint, Brushes, Rollers & Tools", "Work Orders, Colours & Quantities", "Preparing Surfaces: Cover, Fill, Sand & Prime", "Painting Walls, Ceilings, Trim & Finishes", "Paint, Thinners, Labels & Fumes", "Sanding, Old Paint & Dust", "Ladders, Scaffolds & Working at Height", "Customers, Furniture, Mistakes & Handover", "Painter Team, Foreman & Pay"];
+professionLessons["টাইলস ফিটার"] = ["Tiles, Trowels, Spacers & Hand Tools", "Layout, Measuring, Patterns & Quantities", "Preparing Floors & Walls", "Mixing Adhesive & Laying Tiles", "Cutting Tiles & Dust", "Grout, Joints, Sealing & Cleaning", "Cement, Adhesive, Knees & Your Body", "Repairs, Odd Spaces & Customer Handover", "Tile Team, Foreman & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1200,7 +1210,16 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Sanding, Old Paint & Dust":"ঘষা পুরনো রং ধুলো মাস্ক sand old paint dust mask",
     "Ladders, Scaffolds & Working at Height":"মই ভারা উঁচু ladder scaffold height",
     "Customers, Furniture, Mistakes & Handover":"গ্রাহক সোফা ভুল customer sofa mistake handover",
-    "Painter Team, Foreman & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime"
+    "Painter Team, Foreman & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime",
+    "Tiles, Trowels, Spacers & Hand Tools":"টাইল ট্রোয়েল স্পেসার লেভেল tile trowel spacer level",
+    "Layout, Measuring, Patterns & Quantities":"লেআউট মাপ প্যাটার্ন layout measure pattern centre",
+    "Preparing Floors & Walls":"মেঝে সমান ওয়াটারপ্রুফিং floor level waterproofing remove",
+    "Mixing Adhesive & Laying Tiles":"আঠা মর্টার বসানো adhesive mortar lay press hollow",
+    "Cutting Tiles & Dust":"টাইল কাটা ধুলো সিলিকা cut wet dust silica mask",
+    "Grout, Joints, Sealing & Cleaning":"গ্রাউট জোড় সিলার grout joint sealer sponge",
+    "Cement, Adhesive, Knees & Your Body":"সিমেন্ট চামড়া হাঁটু গ্লাভস cement skin knee gloves burn",
+    "Repairs, Odd Spaces & Customer Handover":"ভাঙা টাইল মেরামত গ্রাহক broken replace corner customer",
+    "Tile Team, Foreman & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
