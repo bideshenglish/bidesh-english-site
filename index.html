@@ -764,7 +764,16 @@ const lessonLinks = {
   "Unloading, Carrying, Cranes & Signals": "lesson.html?id=sf-lift",
   "Back, Hands, Knees & Weather": "lesson.html?id=sf-body",
   "Checking Before the Pour": "lesson.html?id=sf-check",
-  "Steel Fixer Team, Foreman & Pay": "lesson.html?id=sf-team"
+  "Steel Fixer Team, Foreman & Pay": "lesson.html?id=sf-team",
+  "Paint, Brushes, Rollers & Tools": "lesson.html?id=pt-tools",
+  "Work Orders, Colours & Quantities": "lesson.html?id=pt-order",
+  "Preparing Surfaces: Cover, Fill, Sand & Prime": "lesson.html?id=pt-prep",
+  "Painting Walls, Ceilings, Trim & Finishes": "lesson.html?id=pt-apply",
+  "Paint, Thinners, Labels & Fumes": "lesson.html?id=pt-chem",
+  "Sanding, Old Paint & Dust": "lesson.html?id=pt-dust",
+  "Ladders, Scaffolds & Working at Height": "lesson.html?id=pt-height",
+  "Customers, Furniture, Mistakes & Handover": "lesson.html?id=pt-client",
+  "Painter Team, Foreman & Pay": "lesson.html?id=pt-team"
 };
 
 (function(){
@@ -898,6 +907,7 @@ professionLessons["ওয়েল্ডার / ফ্যাব্রিকে�
 professionLessons["মেসন (রাজমিস্ত্রি)"] = ["Bricks, Blocks, Mortar & Mason Tools", "Mixing Mortar & Protecting Your Skin", "Laying, Level, Plumb & Measuring", "Plastering, Finishing & Cleaning", "Cutting Bricks & Silica Dust", "Ladders, Scaffolds, Height & Lifting", "Mason Team, Helpers & Pay"];
 professionLessons["কার্পেন্টার"] = ["Wood, Boards & Hand Tools", "Plans, Measuring & Marking", "Saws & Kickback Safety", "Drills, Sanders, Nail Guns, Cords & Dust", "Nails, Screws, Glue & Joints", "Formwork for Concrete", "Framing, Studs, Shoring & Scaffolds", "Doors, Windows, Trim & Finishing", "Ladders, Heights, Openings & Tidy Sites", "Carpenter Team, Foreman, Handover & Pay"];
 professionLessons["স্টিল ফিক্সার"] = ["Rebar, Bar Sizes & Hand Tools", "Bar Schedules, Spacing, Cover & Quantities", "Cutting & Bending Bars", "Placing, Tying, Chairs & Mesh", "Sharp Ends, Caps & Walking on Rebar", "Unloading, Carrying, Cranes & Signals", "Back, Hands, Knees & Weather", "Checking Before the Pour", "Steel Fixer Team, Foreman & Pay"];
+professionLessons["পেইন্টার"] = ["Paint, Brushes, Rollers & Tools", "Work Orders, Colours & Quantities", "Preparing Surfaces: Cover, Fill, Sand & Prime", "Painting Walls, Ceilings, Trim & Finishes", "Paint, Thinners, Labels & Fumes", "Sanding, Old Paint & Dust", "Ladders, Scaffolds & Working at Height", "Customers, Furniture, Mistakes & Handover", "Painter Team, Foreman & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1181,7 +1191,16 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Unloading, Carrying, Cranes & Signals":"ক্রেন ভারী বান্ডিল সংকেত crane heavy bundle signal",
     "Back, Hands, Knees & Weather":"কোমর ব্যথা হাত কাটা গরম back hurt cut heat break",
     "Checking Before the Pour":"ঢালার আগে পরীক্ষা pour check missing loose",
-    "Steel Fixer Team, Foreman & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime"
+    "Steel Fixer Team, Foreman & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime",
+    "Paint, Brushes, Rollers & Tools":"রং ব্রাশ রোলার পুটি paint brush roller putty",
+    "Work Orders, Colours & Quantities":"রং কোড কোট হিসাব colour coat quantity order",
+    "Preparing Surfaces: Cover, Fill, Sand & Prime":"ফাটল পুটি প্রাইমার ঢাকা crack fill primer cover tape",
+    "Painting Walls, Ceilings, Trim & Finishes":"দেয়াল ছাদ ভেজা রং wet ceiling wall coat dry",
+    "Paint, Thinners, Labels & Fumes":"থিনার লেবেল গ্যাস মাথা ঘোরা thinner label fumes dizzy",
+    "Sanding, Old Paint & Dust":"ঘষা পুরনো রং ধুলো মাস্ক sand old paint dust mask",
+    "Ladders, Scaffolds & Working at Height":"মই ভারা উঁচু ladder scaffold height",
+    "Customers, Furniture, Mistakes & Handover":"গ্রাহক সোফা ভুল customer sofa mistake handover",
+    "Painter Team, Foreman & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
