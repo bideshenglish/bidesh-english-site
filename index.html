@@ -782,7 +782,16 @@ const lessonLinks = {
   "Grout, Joints, Sealing & Cleaning": "lesson.html?id=tl-grout",
   "Cement, Adhesive, Knees & Your Body": "lesson.html?id=tl-skin",
   "Repairs, Odd Spaces & Customer Handover": "lesson.html?id=tl-fix",
-  "Tile Team, Foreman & Pay": "lesson.html?id=tl-team"
+  "Tile Team, Foreman & Pay": "lesson.html?id=tl-team",
+  "AC & Fridge Parts and Hand Tools": "lesson.html?id=ac-tools",
+  "Work Orders, Faults & Customer Talk": "lesson.html?id=ac-plans",
+  "Installing Units, Brackets & Pipes": "lesson.html?id=ac-install",
+  "Power Off, Testing Wires & Controls": "lesson.html?id=ac-elec",
+  "Refrigerant, Leaks & Cylinders": "lesson.html?id=ac-leak",
+  "Filters, Cleaning, Drains & Maintenance": "lesson.html?id=ac-service",
+  "Finding Faults: Not Cooling, Noise & Ice": "lesson.html?id=ac-fault",
+  "Ladders, Roofs, Heavy Units & Hot Spaces": "lesson.html?id=ac-roof",
+  "AC Technician Team, Foreman & Pay": "lesson.html?id=ac-team"
 };
 
 (function(){
@@ -918,6 +927,7 @@ professionLessons["কার্পেন্টার"] = ["Wood, Boards & Hand T
 professionLessons["স্টিল ফিক্সার"] = ["Rebar, Bar Sizes & Hand Tools", "Bar Schedules, Spacing, Cover & Quantities", "Cutting & Bending Bars", "Placing, Tying, Chairs & Mesh", "Sharp Ends, Caps & Walking on Rebar", "Unloading, Carrying, Cranes & Signals", "Back, Hands, Knees & Weather", "Checking Before the Pour", "Steel Fixer Team, Foreman & Pay"];
 professionLessons["পেইন্টার"] = ["Paint, Brushes, Rollers & Tools", "Work Orders, Colours & Quantities", "Preparing Surfaces: Cover, Fill, Sand & Prime", "Painting Walls, Ceilings, Trim & Finishes", "Paint, Thinners, Labels & Fumes", "Sanding, Old Paint & Dust", "Ladders, Scaffolds & Working at Height", "Customers, Furniture, Mistakes & Handover", "Painter Team, Foreman & Pay"];
 professionLessons["টাইলস ফিটার"] = ["Tiles, Trowels, Spacers & Hand Tools", "Layout, Measuring, Patterns & Quantities", "Preparing Floors & Walls", "Mixing Adhesive & Laying Tiles", "Cutting Tiles & Dust", "Grout, Joints, Sealing & Cleaning", "Cement, Adhesive, Knees & Your Body", "Repairs, Odd Spaces & Customer Handover", "Tile Team, Foreman & Pay"];
+professionLessons["এসি ও রেফ্রিজারেটর টেকনিশিয়ান"] = ["AC & Fridge Parts and Hand Tools", "Work Orders, Faults & Customer Talk", "Installing Units, Brackets & Pipes", "Power Off, Testing Wires & Controls", "Refrigerant, Leaks & Cylinders", "Filters, Cleaning, Drains & Maintenance", "Finding Faults: Not Cooling, Noise & Ice", "Ladders, Roofs, Heavy Units & Hot Spaces", "AC Technician Team, Foreman & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1219,7 +1229,16 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Grout, Joints, Sealing & Cleaning":"গ্রাউট জোড় সিলার grout joint sealer sponge",
     "Cement, Adhesive, Knees & Your Body":"সিমেন্ট চামড়া হাঁটু গ্লাভস cement skin knee gloves burn",
     "Repairs, Odd Spaces & Customer Handover":"ভাঙা টাইল মেরামত গ্রাহক broken replace corner customer",
-    "Tile Team, Foreman & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime"
+    "Tile Team, Foreman & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime",
+    "AC & Fridge Parts and Hand Tools":"এসি ফ্রিজ কম্প্রেসার ফিল্টার রেঞ্চ compressor filter wrench thermostat",
+    "Work Orders, Faults & Customer Talk":"ওয়ার্ক অর্ডার সমস্যা গ্রাহক work order fault customer problem",
+    "Installing Units, Brackets & Pipes":"ইউনিট ব্র্যাকেট পাইপ বসানো install unit bracket pipe drill mount",
+    "Power Off, Testing Wires & Controls":"বিদ্যুৎ বন্ধ লকআউট তার power off lockout test wires switch",
+    "Refrigerant, Leaks & Cylinders":"রেফ্রিজারেন্ট লিক সিলিন্ডার refrigerant leak cylinder dizzy",
+    "Filters, Cleaning, Drains & Maintenance":"ফিল্টার ড্রেন ডাক্ট পরিষ্কার filter drain duct mould clean",
+    "Finding Faults: Not Cooling, Noise & Ice":"ঠান্ডা না শব্দ বরফ not cooling noise ice fault",
+    "Ladders, Roofs, Heavy Units & Hot Spaces":"মই ছাদ ভারী গরম ladder roof heavy hot break",
+    "AC Technician Team, Foreman & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
