@@ -791,7 +791,16 @@ const lessonLinks = {
   "Filters, Cleaning, Drains & Maintenance": "lesson.html?id=ac-service",
   "Finding Faults: Not Cooling, Noise & Ice": "lesson.html?id=ac-fault",
   "Ladders, Roofs, Heavy Units & Hot Spaces": "lesson.html?id=ac-roof",
-  "AC Technician Team, Foreman & Pay": "lesson.html?id=ac-team"
+  "AC Technician Team, Foreman & Pay": "lesson.html?id=ac-team",
+  "Greeting Customers & Finding What They Need": "lesson.html?id=sh-greet",
+  "Products, Sizes, Colours & Showing Items": "lesson.html?id=sh-goods",
+  "Prices, Totals, Change & Receipts": "lesson.html?id=sh-price",
+  "Cash, Cards & Counting the Drawer": "lesson.html?id=sh-pay",
+  "Returns, Exchanges & Complaints": "lesson.html?id=sh-return",
+  "Stock, Shelves, Displays & Inventory": "lesson.html?id=sh-stock",
+  "Security, Theft & Staying Safe": "lesson.html?id=sh-theft",
+  "Lifting, Cuts, Slips & Long Standing": "lesson.html?id=sh-body",
+  "Shop Team, Manager, Shifts & Pay": "lesson.html?id=sh-team"
 };
 
 (function(){
@@ -928,6 +937,7 @@ professionLessons["স্টিল ফিক্সার"] = ["Rebar, Bar Sizes 
 professionLessons["পেইন্টার"] = ["Paint, Brushes, Rollers & Tools", "Work Orders, Colours & Quantities", "Preparing Surfaces: Cover, Fill, Sand & Prime", "Painting Walls, Ceilings, Trim & Finishes", "Paint, Thinners, Labels & Fumes", "Sanding, Old Paint & Dust", "Ladders, Scaffolds & Working at Height", "Customers, Furniture, Mistakes & Handover", "Painter Team, Foreman & Pay"];
 professionLessons["টাইলস ফিটার"] = ["Tiles, Trowels, Spacers & Hand Tools", "Layout, Measuring, Patterns & Quantities", "Preparing Floors & Walls", "Mixing Adhesive & Laying Tiles", "Cutting Tiles & Dust", "Grout, Joints, Sealing & Cleaning", "Cement, Adhesive, Knees & Your Body", "Repairs, Odd Spaces & Customer Handover", "Tile Team, Foreman & Pay"];
 professionLessons["এসি ও রেফ্রিজারেটর টেকনিশিয়ান"] = ["AC & Fridge Parts and Hand Tools", "Work Orders, Faults & Customer Talk", "Installing Units, Brackets & Pipes", "Power Off, Testing Wires & Controls", "Refrigerant, Leaks & Cylinders", "Filters, Cleaning, Drains & Maintenance", "Finding Faults: Not Cooling, Noise & Ice", "Ladders, Roofs, Heavy Units & Hot Spaces", "AC Technician Team, Foreman & Pay"];
+professionLessons["সেলসম্যান / ক্যাশিয়ার / শপ অ্যাসিস্ট্যান্ট"] = ["Greeting Customers & Finding What They Need", "Products, Sizes, Colours & Showing Items", "Prices, Totals, Change & Receipts", "Cash, Cards & Counting the Drawer", "Returns, Exchanges & Complaints", "Stock, Shelves, Displays & Inventory", "Security, Theft & Staying Safe", "Lifting, Cuts, Slips & Long Standing", "Shop Team, Manager, Shifts & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1238,7 +1248,16 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Filters, Cleaning, Drains & Maintenance":"ফিল্টার ড্রেন ডাক্ট পরিষ্কার filter drain duct mould clean",
     "Finding Faults: Not Cooling, Noise & Ice":"ঠান্ডা না শব্দ বরফ not cooling noise ice fault",
     "Ladders, Roofs, Heavy Units & Hot Spaces":"মই ছাদ ভারী গরম ladder roof heavy hot break",
-    "AC Technician Team, Foreman & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime"
+    "AC Technician Team, Foreman & Pay":"ফোরম্যান দল বেতন ওভারটাইম foreman team pay overtime",
+    "Greeting Customers & Finding What They Need":"গ্রাহক স্বাগত শপ greet customer shelf help",
+    "Products, Sizes, Colours & Showing Items":"সাইজ রং পণ্য size colour try on fitting",
+    "Prices, Totals, Change & Receipts":"দাম মোট ভাংতি রসিদ price total change receipt thirteen thirty fifteen fifty",
+    "Cash, Cards & Counting the Drawer":"নগদ কার্ড ড্রয়ার cash card drawer pin declined",
+    "Returns, Exchanges & Complaints":"ফেরত বদল অভিযোগ return exchange refund complaint",
+    "Stock, Shelves, Displays & Inventory":"স্টক তাক মেয়াদ stock shelf expired inventory",
+    "Security, Theft & Staying Safe":"চুরি নিরাপত্তা ক্যামেরা theft security camera alarm lock",
+    "Lifting, Cuts, Slips & Long Standing":"ভারী কাটা পিছলে heavy lift cut slip wet floor",
+    "Shop Team, Manager, Shifts & Pay":"ম্যানেজার শিফট বেতন manager shift pay overtime"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
