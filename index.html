@@ -800,7 +800,17 @@ const lessonLinks = {
   "Stock, Shelves, Displays & Inventory": "lesson.html?id=sh-stock",
   "Security, Theft & Staying Safe": "lesson.html?id=sh-theft",
   "Lifting, Cuts, Slips & Long Standing": "lesson.html?id=sh-body",
-  "Shop Team, Manager, Shifts & Pay": "lesson.html?id=sh-team"
+  "Shop Team, Manager, Shifts & Pay": "lesson.html?id=sh-team",
+  "Meeting the Family & Daily Routine": "lesson.html?id=cg-hello",
+  "Bathing, Dressing, Toilet & Dignity": "lesson.html?id=cg-body",
+  "Walking, Getting Up & Preventing Falls": "lesson.html?id=cg-move",
+  "Meals, Cooking, Shopping & Housework": "lesson.html?id=cg-meals",
+  "Reporting Changes, Notes & Doctor Visits": "lesson.html?id=cg-health",
+  "Clean Hands, Infection & Staying Healthy": "lesson.html?id=cg-clean",
+  "Babies: Feeding, Diapers, Bottles & Safe Sleep": "lesson.html?id=cg-baby",
+  "Children: Play, Safety, Behaviour & Parents": "lesson.html?id=cg-kids",
+  "Feeling Unwell, Accidents & Calling for Help": "lesson.html?id=cg-emerg",
+  "Caregiver Hours, Family Rules & Pay": "lesson.html?id=cg-team"
 };
 
 (function(){
@@ -938,6 +948,7 @@ professionLessons["পেইন্টার"] = ["Paint, Brushes, Rollers & Tool
 professionLessons["টাইলস ফিটার"] = ["Tiles, Trowels, Spacers & Hand Tools", "Layout, Measuring, Patterns & Quantities", "Preparing Floors & Walls", "Mixing Adhesive & Laying Tiles", "Cutting Tiles & Dust", "Grout, Joints, Sealing & Cleaning", "Cement, Adhesive, Knees & Your Body", "Repairs, Odd Spaces & Customer Handover", "Tile Team, Foreman & Pay"];
 professionLessons["এসি ও রেফ্রিজারেটর টেকনিশিয়ান"] = ["AC & Fridge Parts and Hand Tools", "Work Orders, Faults & Customer Talk", "Installing Units, Brackets & Pipes", "Power Off, Testing Wires & Controls", "Refrigerant, Leaks & Cylinders", "Filters, Cleaning, Drains & Maintenance", "Finding Faults: Not Cooling, Noise & Ice", "Ladders, Roofs, Heavy Units & Hot Spaces", "AC Technician Team, Foreman & Pay"];
 professionLessons["সেলসম্যান / ক্যাশিয়ার / শপ অ্যাসিস্ট্যান্ট"] = ["Greeting Customers & Finding What They Need", "Products, Sizes, Colours & Showing Items", "Prices, Totals, Change & Receipts", "Cash, Cards & Counting the Drawer", "Returns, Exchanges & Complaints", "Stock, Shelves, Displays & Inventory", "Security, Theft & Staying Safe", "Lifting, Cuts, Slips & Long Standing", "Shop Team, Manager, Shifts & Pay"];
+professionLessons["কেয়ারগিভার (বয়স্ক ও শিশুর যত্ন)"] = ["Meeting the Family & Daily Routine", "Bathing, Dressing, Toilet & Dignity", "Walking, Getting Up & Preventing Falls", "Meals, Cooking, Shopping & Housework", "Reporting Changes, Notes & Doctor Visits", "Clean Hands, Infection & Staying Healthy", "Babies: Feeding, Diapers, Bottles & Safe Sleep", "Children: Play, Safety, Behaviour & Parents", "Feeling Unwell, Accidents & Calling for Help", "Caregiver Hours, Family Rules & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1257,7 +1268,17 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Stock, Shelves, Displays & Inventory":"স্টক তাক মেয়াদ stock shelf expired inventory",
     "Security, Theft & Staying Safe":"চুরি নিরাপত্তা ক্যামেরা theft security camera alarm lock",
     "Lifting, Cuts, Slips & Long Standing":"ভারী কাটা পিছলে heavy lift cut slip wet floor",
-    "Shop Team, Manager, Shifts & Pay":"ম্যানেজার শিফট বেতন manager shift pay overtime"
+    "Shop Team, Manager, Shifts & Pay":"ম্যানেজার শিফট বেতন manager shift pay overtime",
+    "Meeting the Family & Daily Routine":"কেয়ারগিভার পরিচয় রুটিন carer family routine hello",
+    "Bathing, Dressing, Toilet & Dignity":"স্নান পোশাক টয়লেট মর্যাদা bath dress toilet dignity",
+    "Walking, Getting Up & Preventing Falls":"হাঁটা ওঠা পড়ে যাওয়া walk stand fall dizzy",
+    "Meals, Cooking, Shopping & Housework":"খাবার রান্না বাজার meal cook shop laundry",
+    "Reporting Changes, Notes & Doctor Visits":"জ্বর নার্স ডাক্তার নোট fever nurse doctor notes change",
+    "Clean Hands, Infection & Staying Healthy":"হাত ধোওয়া সাবান সংক্রমণ wash hands soap cough mask",
+    "Babies: Feeding, Diapers, Bottles & Safe Sleep":"শিশু বোতল ডায়াপার ঘুম baby bottle diaper safe sleep",
+    "Children: Play, Safety, Behaviour & Parents":"বাচ্চা খেলা বাবা-মা children play toy parents",
+    "Feeling Unwell, Accidents & Calling for Help":"জরুরি সাহায্য ঠিকানা emergency help address fell",
+    "Caregiver Hours, Family Rules & Pay":"সময় ছুটি বেতন hours day off pay agency overtime"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
