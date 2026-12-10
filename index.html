@@ -820,7 +820,16 @@ const lessonLinks = {
   "Moving Patients, Beds & Preventing Falls": "lesson.html?id=nr-lift",
   "Talking with Patients & Families": "lesson.html?id=nr-talk",
   "Notes, Charts & Medicine Safety": "lesson.html?id=nr-notes",
-  "Emergencies, Violence, Long Shifts & Pay": "lesson.html?id=nr-shift"
+  "Emergencies, Violence, Long Shifts & Pay": "lesson.html?id=nr-shift",
+  "Call Bells, Patients & Your Ward Team": "lesson.html?id=hc-hello",
+  "Washing, Dressing, Toilet & Dignity": "lesson.html?id=hc-care",
+  "Meals, Diet Limits & Records": "lesson.html?id=hc-eat",
+  "Turning, Lifting & Moving Patients": "lesson.html?id=hc-move",
+  "Wheelchairs, Stretchers & Transport": "lesson.html?id=hc-trans",
+  "Cleaning, Linen, Waste & Disinfecting": "lesson.html?id=hc-clean",
+  "Watching, Vital Signs & Reporting": "lesson.html?id=hc-watch",
+  "Slips, Aggressive Patients & Emergencies": "lesson.html?id=hc-safe",
+  "Specimens, Supplies, Shifts & Pay": "lesson.html?id=hc-team"
 };
 
 (function(){
@@ -960,6 +969,7 @@ professionLessons["এসি ও রেফ্রিজারেটর টেক�
 professionLessons["সেলসম্যান / ক্যাশিয়ার / শপ অ্যাসিস্ট্যান্ট"] = ["Greeting Customers & Finding What They Need", "Products, Sizes, Colours & Showing Items", "Prices, Totals, Change & Receipts", "Cash, Cards & Counting the Drawer", "Returns, Exchanges & Complaints", "Stock, Shelves, Displays & Inventory", "Security, Theft & Staying Safe", "Lifting, Cuts, Slips & Long Standing", "Shop Team, Manager, Shifts & Pay"];
 professionLessons["কেয়ারগিভার (বয়স্ক ও শিশুর যত্ন)"] = ["Meeting the Family & Daily Routine", "Bathing, Dressing, Toilet & Dignity", "Walking, Getting Up & Preventing Falls", "Meals, Cooking, Shopping & Housework", "Reporting Changes, Notes & Doctor Visits", "Clean Hands, Infection & Staying Healthy", "Babies: Feeding, Diapers, Bottles & Safe Sleep", "Children: Play, Safety, Behaviour & Parents", "Feeling Unwell, Accidents & Calling for Help", "Caregiver Hours, Family Rules & Pay"];
 professionLessons["নার্স"] = ["The Ward, Your Team & Starting a Shift", "Patient Name, Wristband & Admission", "Vital Signs: Temperature, Pulse & Breathing", "Reporting Changes to the Doctor & Handover", "Clean Hands, Gloves & Preventing Infection", "Sharps, Needles & Single-Use Safety", "Moving Patients, Beds & Preventing Falls", "Talking with Patients & Families", "Notes, Charts & Medicine Safety", "Emergencies, Violence, Long Shifts & Pay"];
+professionLessons["হেলথকেয়ার সহায়ক"] = ["Call Bells, Patients & Your Ward Team", "Washing, Dressing, Toilet & Dignity", "Meals, Diet Limits & Records", "Turning, Lifting & Moving Patients", "Wheelchairs, Stretchers & Transport", "Cleaning, Linen, Waste & Disinfecting", "Watching, Vital Signs & Reporting", "Slips, Aggressive Patients & Emergencies", "Specimens, Supplies, Shifts & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1299,7 +1309,16 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Moving Patients, Beds & Preventing Falls":"nurse lift move patient fall নার্স রোগী সরানো",
     "Talking with Patients & Families":"nurse talk patient family নার্স রোগী পরিবার",
     "Notes, Charts & Medicine Safety":"nurse notes chart medicine safety নার্স নোট চার্ট",
-    "Emergencies, Violence, Long Shifts & Pay":"nurse emergency violence shift pay contract নার্স জরুরি"
+    "Emergencies, Violence, Long Shifts & Pay":"nurse emergency violence shift pay contract নার্স জরুরি",
+    "Call Bells, Patients & Your Ward Team":"healthcare assistant call bell ward team হেলথকেয়ার সহায়ক কল বেল",
+    "Washing, Dressing, Toilet & Dignity":"assistant washing dressing toilet dignity ধোয়া পোশাক টয়লেট",
+    "Meals, Diet Limits & Records":"assistant meals diet allergy tray খাবার ট্রে খাদ্য",
+    "Turning, Lifting & Moving Patients":"assistant turn lift move patient রোগী তোলা ঘোরানো",
+    "Wheelchairs, Stretchers & Transport":"orderly wheelchair stretcher transport হুইলচেয়ার স্ট্রেচার",
+    "Cleaning, Linen, Waste & Disinfecting":"assistant cleaning linen waste disinfect চাদর বর্জ্য জীবাণু",
+    "Watching, Vital Signs & Reporting":"assistant vital signs report pain নজর লক্ষণ ব্যথা",
+    "Slips, Aggressive Patients & Emergencies":"assistant slip fall violence emergency পিছলে হিংস্র জরুরি",
+    "Specimens, Supplies, Shifts & Pay":"assistant specimen supplies shift pay নমুনা শিফট বেতন"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
