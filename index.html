@@ -829,7 +829,15 @@ const lessonLinks = {
   "Cleaning, Linen, Waste & Disinfecting": "lesson.html?id=hc-clean",
   "Watching, Vital Signs & Reporting": "lesson.html?id=hc-watch",
   "Slips, Aggressive Patients & Emergencies": "lesson.html?id=hc-safe",
-  "Specimens, Supplies, Shifts & Pay": "lesson.html?id=hc-team"
+  "Specimens, Supplies, Shifts & Pay": "lesson.html?id=hc-team",
+  "Meeting the Client, Site & Daily Plan": "lesson.html?id=gd-hello",
+  "Hand Tools: Check Before You Use": "lesson.html?id=gd-tools",
+  "Mowers, Trimmers & Power Equipment": "lesson.html?id=gd-mow",
+  "Pruning Trees, Ladders & Power Lines": "lesson.html?id=gd-trees",
+  "Plants, Soil, Watering & Planting": "lesson.html?id=gd-plants",
+  "Chemicals, Labels & Safety Data Sheets": "lesson.html?id=gd-chem",
+  "Heat, Water & Heavy Lifting": "lesson.html?id=gd-heat",
+  "Gardening Team, Truck, Hours & Pay": "lesson.html?id=gd-team"
 };
 
 (function(){
@@ -970,6 +978,7 @@ professionLessons["সেলসম্যান / ক্যাশিয়ার 
 professionLessons["কেয়ারগিভার (বয়স্ক ও শিশুর যত্ন)"] = ["Meeting the Family & Daily Routine", "Bathing, Dressing, Toilet & Dignity", "Walking, Getting Up & Preventing Falls", "Meals, Cooking, Shopping & Housework", "Reporting Changes, Notes & Doctor Visits", "Clean Hands, Infection & Staying Healthy", "Babies: Feeding, Diapers, Bottles & Safe Sleep", "Children: Play, Safety, Behaviour & Parents", "Feeling Unwell, Accidents & Calling for Help", "Caregiver Hours, Family Rules & Pay"];
 professionLessons["নার্স"] = ["The Ward, Your Team & Starting a Shift", "Patient Name, Wristband & Admission", "Vital Signs: Temperature, Pulse & Breathing", "Reporting Changes to the Doctor & Handover", "Clean Hands, Gloves & Preventing Infection", "Sharps, Needles & Single-Use Safety", "Moving Patients, Beds & Preventing Falls", "Talking with Patients & Families", "Notes, Charts & Medicine Safety", "Emergencies, Violence, Long Shifts & Pay"];
 professionLessons["হেলথকেয়ার সহায়ক"] = ["Call Bells, Patients & Your Ward Team", "Washing, Dressing, Toilet & Dignity", "Meals, Diet Limits & Records", "Turning, Lifting & Moving Patients", "Wheelchairs, Stretchers & Transport", "Cleaning, Linen, Waste & Disinfecting", "Watching, Vital Signs & Reporting", "Slips, Aggressive Patients & Emergencies", "Specimens, Supplies, Shifts & Pay"];
+professionLessons["গার্ডেনার"] = ["Meeting the Client, Site & Daily Plan", "Hand Tools: Check Before You Use", "Mowers, Trimmers & Power Equipment", "Pruning Trees, Ladders & Power Lines", "Plants, Soil, Watering & Planting", "Chemicals, Labels & Safety Data Sheets", "Heat, Water & Heavy Lifting", "Gardening Team, Truck, Hours & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1318,7 +1327,15 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Cleaning, Linen, Waste & Disinfecting":"assistant cleaning linen waste disinfect চাদর বর্জ্য জীবাণু",
     "Watching, Vital Signs & Reporting":"assistant vital signs report pain নজর লক্ষণ ব্যথা",
     "Slips, Aggressive Patients & Emergencies":"assistant slip fall violence emergency পিছলে হিংস্র জরুরি",
-    "Specimens, Supplies, Shifts & Pay":"assistant specimen supplies shift pay নমুনা শিফট বেতন"
+    "Specimens, Supplies, Shifts & Pay":"assistant specimen supplies shift pay নমুনা শিফট বেতন",
+    "Meeting the Client, Site & Daily Plan":"gardener client garden plan মালি বাগান ক্লায়েন্ট",
+    "Hand Tools: Check Before You Use":"gardener hand tools shovel rake বেলচা যন্ত্র",
+    "Mowers, Trimmers & Power Equipment":"gardener mower trimmer chainsaw মাওয়ার ঘাস",
+    "Pruning Trees, Ladders & Power Lines":"gardener tree pruning ladder power line গাছ ছাঁটা মই",
+    "Plants, Soil, Watering & Planting":"gardener plants soil water planting গাছ মাটি পানি",
+    "Chemicals, Labels & Safety Data Sheets":"gardener chemicals label safety রাসায়নিক লেবেল",
+    "Heat, Water & Heavy Lifting":"gardener heat water lifting গরম পানি ভারী",
+    "Gardening Team, Truck, Hours & Pay":"gardener team truck hours pay বাগান টিম ট্রাক বেতন"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
