@@ -810,7 +810,17 @@ const lessonLinks = {
   "Babies: Feeding, Diapers, Bottles & Safe Sleep": "lesson.html?id=cg-baby",
   "Children: Play, Safety, Behaviour & Parents": "lesson.html?id=cg-kids",
   "Feeling Unwell, Accidents & Calling for Help": "lesson.html?id=cg-emerg",
-  "Caregiver Hours, Family Rules & Pay": "lesson.html?id=cg-team"
+  "Caregiver Hours, Family Rules & Pay": "lesson.html?id=cg-team",
+  "The Ward, Your Team & Starting a Shift": "lesson.html?id=nr-ward",
+  "Patient Name, Wristband & Admission": "lesson.html?id=nr-id",
+  "Vital Signs: Temperature, Pulse & Breathing": "lesson.html?id=nr-vitals",
+  "Reporting Changes to the Doctor & Handover": "lesson.html?id=nr-report",
+  "Clean Hands, Gloves & Preventing Infection": "lesson.html?id=nr-hands",
+  "Sharps, Needles & Single-Use Safety": "lesson.html?id=nr-sharps",
+  "Moving Patients, Beds & Preventing Falls": "lesson.html?id=nr-lift",
+  "Talking with Patients & Families": "lesson.html?id=nr-talk",
+  "Notes, Charts & Medicine Safety": "lesson.html?id=nr-notes",
+  "Emergencies, Violence, Long Shifts & Pay": "lesson.html?id=nr-shift"
 };
 
 (function(){
@@ -949,6 +959,7 @@ professionLessons["টাইলস ফিটার"] = ["Tiles, Trowels, Spacers
 professionLessons["এসি ও রেফ্রিজারেটর টেকনিশিয়ান"] = ["AC & Fridge Parts and Hand Tools", "Work Orders, Faults & Customer Talk", "Installing Units, Brackets & Pipes", "Power Off, Testing Wires & Controls", "Refrigerant, Leaks & Cylinders", "Filters, Cleaning, Drains & Maintenance", "Finding Faults: Not Cooling, Noise & Ice", "Ladders, Roofs, Heavy Units & Hot Spaces", "AC Technician Team, Foreman & Pay"];
 professionLessons["সেলসম্যান / ক্যাশিয়ার / শপ অ্যাসিস্ট্যান্ট"] = ["Greeting Customers & Finding What They Need", "Products, Sizes, Colours & Showing Items", "Prices, Totals, Change & Receipts", "Cash, Cards & Counting the Drawer", "Returns, Exchanges & Complaints", "Stock, Shelves, Displays & Inventory", "Security, Theft & Staying Safe", "Lifting, Cuts, Slips & Long Standing", "Shop Team, Manager, Shifts & Pay"];
 professionLessons["কেয়ারগিভার (বয়স্ক ও শিশুর যত্ন)"] = ["Meeting the Family & Daily Routine", "Bathing, Dressing, Toilet & Dignity", "Walking, Getting Up & Preventing Falls", "Meals, Cooking, Shopping & Housework", "Reporting Changes, Notes & Doctor Visits", "Clean Hands, Infection & Staying Healthy", "Babies: Feeding, Diapers, Bottles & Safe Sleep", "Children: Play, Safety, Behaviour & Parents", "Feeling Unwell, Accidents & Calling for Help", "Caregiver Hours, Family Rules & Pay"];
+professionLessons["নার্স"] = ["The Ward, Your Team & Starting a Shift", "Patient Name, Wristband & Admission", "Vital Signs: Temperature, Pulse & Breathing", "Reporting Changes to the Doctor & Handover", "Clean Hands, Gloves & Preventing Infection", "Sharps, Needles & Single-Use Safety", "Moving Patients, Beds & Preventing Falls", "Talking with Patients & Families", "Notes, Charts & Medicine Safety", "Emergencies, Violence, Long Shifts & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1278,7 +1289,17 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Babies: Feeding, Diapers, Bottles & Safe Sleep":"শিশু বোতল ডায়াপার ঘুম baby bottle diaper safe sleep",
     "Children: Play, Safety, Behaviour & Parents":"বাচ্চা খেলা বাবা-মা children play toy parents",
     "Feeling Unwell, Accidents & Calling for Help":"জরুরি সাহায্য ঠিকানা emergency help address fell",
-    "Caregiver Hours, Family Rules & Pay":"সময় ছুটি বেতন hours day off pay agency overtime"
+    "Caregiver Hours, Family Rules & Pay":"সময় ছুটি বেতন hours day off pay agency overtime",
+    "The Ward, Your Team & Starting a Shift":"nurse ward team shift hospital নার্স ওয়ার্ড শিফট",
+    "Patient Name, Wristband & Admission":"nurse patient name wristband admission নার্স রোগী ভর্তি",
+    "Vital Signs: Temperature, Pulse & Breathing":"nurse vital signs temperature pulse নার্স ভাইটাল সাইন",
+    "Reporting Changes to the Doctor & Handover":"nurse doctor report handover নার্স ডাক্তার হ্যান্ডওভার",
+    "Clean Hands, Gloves & Preventing Infection":"nurse hand hygiene gloves infection নার্স হাত সংক্রমণ",
+    "Sharps, Needles & Single-Use Safety":"nurse needle sharps safety নার্স সুঁই",
+    "Moving Patients, Beds & Preventing Falls":"nurse lift move patient fall নার্স রোগী সরানো",
+    "Talking with Patients & Families":"nurse talk patient family নার্স রোগী পরিবার",
+    "Notes, Charts & Medicine Safety":"nurse notes chart medicine safety নার্স নোট চার্ট",
+    "Emergencies, Violence, Long Shifts & Pay":"nurse emergency violence shift pay contract নার্স জরুরি"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
