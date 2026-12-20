@@ -837,7 +837,17 @@ const lessonLinks = {
   "Plants, Soil, Watering & Planting": "lesson.html?id=gd-plants",
   "Chemicals, Labels & Safety Data Sheets": "lesson.html?id=gd-chem",
   "Heat, Water & Heavy Lifting": "lesson.html?id=gd-heat",
-  "Gardening Team, Truck, Hours & Pay": "lesson.html?id=gd-team"
+  "Gardening Team, Truck, Hours & Pay": "lesson.html?id=gd-team",
+  "The Kitchen, Your Station & Orders": "lesson.html?id=ck-hello",
+  "Ingredients, Washing & Preparing": "lesson.html?id=ck-prep",
+  "Knives, Slicers & Mixers: Stay Safe": "lesson.html?id=ck-knife",
+  "Cooking, Recipes & Tasting": "lesson.html?id=ck-cook",
+  "Hot Oil, Steam, Burns & Fire": "lesson.html?id=ck-heat",
+  "Safe Food: Clean, Separate, Cook, Chill": "lesson.html?id=ck-safe",
+  "Stock, Fridge, Dates & Deliveries": "lesson.html?id=ck-stock",
+  "Rush Hour, Plating & Special Requests": "lesson.html?id=ck-rush",
+  "Cleaning Up, Slips & Heavy Pots": "lesson.html?id=ck-clean",
+  "Chef, Kitchen Team, Hours & Pay": "lesson.html?id=ck-team"
 };
 
 (function(){
@@ -979,6 +989,7 @@ professionLessons["কেয়ারগিভার (বয়স্ক ও শ
 professionLessons["নার্স"] = ["The Ward, Your Team & Starting a Shift", "Patient Name, Wristband & Admission", "Vital Signs: Temperature, Pulse & Breathing", "Reporting Changes to the Doctor & Handover", "Clean Hands, Gloves & Preventing Infection", "Sharps, Needles & Single-Use Safety", "Moving Patients, Beds & Preventing Falls", "Talking with Patients & Families", "Notes, Charts & Medicine Safety", "Emergencies, Violence, Long Shifts & Pay"];
 professionLessons["হেলথকেয়ার সহায়ক"] = ["Call Bells, Patients & Your Ward Team", "Washing, Dressing, Toilet & Dignity", "Meals, Diet Limits & Records", "Turning, Lifting & Moving Patients", "Wheelchairs, Stretchers & Transport", "Cleaning, Linen, Waste & Disinfecting", "Watching, Vital Signs & Reporting", "Slips, Aggressive Patients & Emergencies", "Specimens, Supplies, Shifts & Pay"];
 professionLessons["গার্ডেনার"] = ["Meeting the Client, Site & Daily Plan", "Hand Tools: Check Before You Use", "Mowers, Trimmers & Power Equipment", "Pruning Trees, Ladders & Power Lines", "Plants, Soil, Watering & Planting", "Chemicals, Labels & Safety Data Sheets", "Heat, Water & Heavy Lifting", "Gardening Team, Truck, Hours & Pay"];
+professionLessons["কুক / বাবুর্চি"] = ["The Kitchen, Your Station & Orders", "Ingredients, Washing & Preparing", "Knives, Slicers & Mixers: Stay Safe", "Cooking, Recipes & Tasting", "Hot Oil, Steam, Burns & Fire", "Safe Food: Clean, Separate, Cook, Chill", "Stock, Fridge, Dates & Deliveries", "Rush Hour, Plating & Special Requests", "Cleaning Up, Slips & Heavy Pots", "Chef, Kitchen Team, Hours & Pay"];
 
 const flatOrder = professions.map((_, i) => i);
 const toBn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
@@ -1335,7 +1346,17 @@ document.querySelectorAll('.sub-tabs').forEach(row => {
     "Plants, Soil, Watering & Planting":"gardener plants soil water planting গাছ মাটি পানি",
     "Chemicals, Labels & Safety Data Sheets":"gardener chemicals label safety রাসায়নিক লেবেল",
     "Heat, Water & Heavy Lifting":"gardener heat water lifting গরম পানি ভারী",
-    "Gardening Team, Truck, Hours & Pay":"gardener team truck hours pay বাগান টিম ট্রাক বেতন"
+    "Gardening Team, Truck, Hours & Pay":"gardener team truck hours pay বাগান টিম ট্রাক বেতন",
+    "The Kitchen, Your Station & Orders":"cook kitchen station order chef রান্নাঘর স্টেশন অর্ডার",
+    "Ingredients, Washing & Preparing":"cook ingredients wash prepare উপকরণ ধোয়া প্রস্তুতি",
+    "Knives, Slicers & Mixers: Stay Safe":"cook knife slicer mixer safe ছুরি স্লাইসার মিক্সার",
+    "Cooking, Recipes & Tasting":"cook recipe tasting রান্না রেসিপি স্বাদ",
+    "Hot Oil, Steam, Burns & Fire":"cook hot oil steam burn fire গরম তেল পোড়া আগুন",
+    "Safe Food: Clean, Separate, Cook, Chill":"cook food safety clean separate chill নিরাপদ খাবার",
+    "Stock, Fridge, Dates & Deliveries":"cook stock fridge date delivery ফ্রিজ তারিখ ডেলিভারি",
+    "Rush Hour, Plating & Special Requests":"cook rush plating special request ব্যস্ত সময় সাজানো",
+    "Cleaning Up, Slips & Heavy Pots":"cook cleaning slip heavy pot পরিষ্কার পিছলে ভারী পাত্র",
+    "Chef, Kitchen Team, Hours & Pay":"cook chef team hours pay শেফ টিম সময় বেতন"
   };
   const norm = s => String(s).toLowerCase().replace(/\s+/g,' ').trim();
   const items = [];
